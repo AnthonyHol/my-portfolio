@@ -1,5 +1,6 @@
 ---
 import '../styles/global.css';
+import { langs, switchLang } from '../lib/i18n';
 
 interface Props {
   title: string;
@@ -8,7 +9,7 @@ interface Props {
   /** Page path without language prefix and base, e.g. "/experience/". */
   path: string;
 }
-const { title, description, lang } = Astro.props;
+const { title, description, lang, path } = Astro.props;
 ---
 <!doctype html>
 <html lang={lang}>
@@ -17,6 +18,7 @@ const { title, description, lang } = Astro.props;
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{title}</title>
     <meta name="description" content={description} />
+    {langs.map((l) => <link rel="alternate" hreflang={l} href={switchLang(path, l)} />)}
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" />
