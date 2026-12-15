@@ -30,6 +30,24 @@ describe('contact block', () => {
   });
 });
 
+describe('contact links', () => {
+  it.each(['en', 'sr'])('%s pages carry the real email, GitHub and LinkedIn links', (lang) => {
+    const html = read(`dist/${lang}/index.html`);
+    const contact = html.match(/<section id="contact"[\s\S]*?<\/section>/)?.[0] ?? '';
+    expect(contact).toContain('href="mailto:kholkin.anthony@gmail.com"');
+    expect(contact).toContain('href="https://github.com/AnthonyHol"');
+    expect(contact).toContain('href="https://www.linkedin.com/in/anthony-kholkin-b1172330b/"');
+  });
+
+  it('ships no placeholder contact values', () => {
+    for (const f of htmlFiles()) {
+      const html = read(f);
+      expect(html, f).not.toContain('example.com');
+      expect(html, f).not.toContain('your-profile');
+    }
+  });
+});
+
 describe('CV link', () => {
   it('is not rendered while no CV file exists', () => {
     const hasPdf = existsSync('public/cv/anton-kholkin-cv-en.pdf') || existsSync('public/cv/anton-kholkin-cv-sr.pdf');

@@ -1,8 +1,11 @@
 import { describe, expect, it } from 'vitest';
 import { htmlFiles, read } from './helpers';
 
-// Links (mailto, profile URLs) may legitimately contain the original spelling, so they are ignored.
-const visible = (file: string) => read(file).replace(/\shref="[^"]*"/g, '');
+// Contact links (mailto, profile URLs) legitimately keep the original spelling, so whole anchors to them are ignored.
+const visible = (file: string) =>
+  read(file)
+    .replace(/<a [^>]*href="(?:mailto:|https:\/\/)[^"]*"[^>]*>[\s\S]*?<\/a>/g, '')
+    .replace(/\shref="[^"]*"/g, '');
 const pages = (lang: 'en' | 'sr') => htmlFiles().filter((f) => f.startsWith(`dist/${lang}/`));
 
 describe('the name is spelled per language', () => {
