@@ -64,4 +64,17 @@ const experience = defineCollection({
   }),
 });
 
-export const collections = { home, experience };
+const caseStudy = defineCollection({
+  loader: pages('case'),
+  schema: z.object({
+    back: z.string(),
+    title: z.string(),
+    intro: z.string(),
+    meta: z.string(),
+    stats: z.array(metric.extend({ value: z.string() })).length(3),
+    does: z.object({ title: z.string(), text: z.string(), features: z.array(z.string()).min(1) }),
+    did: z.object({ title: z.string(), paragraphs: z.array(z.string()).min(1) }),
+  }),
+});
+
+export const collections = { home, experience, caseStudy };
