@@ -1,0 +1,17 @@
+:root {
+  --ink: #12141a;
+  --muted: #565b68;
+  --border: #e3e5ec;
+  --surface: #f2f3f7;
+  --accent: #2f3df2;
+  --white: #ffffff;
+  --card-peach: #fde4dc;
+  --card-lilac: #e6def3;
+  --card-periwinkle: #e1e7ff;
+  --card-butter: #fbf3c4;
+  --card-mint: #d6f2e8;
+  --card-sky: #daeafb;
+  --font: 'Roboto', Arial, sans-serif;
+  --page-max: 1080px;
+  --page-pad: 32px;
+}
