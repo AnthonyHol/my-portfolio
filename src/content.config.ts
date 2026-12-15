@@ -42,4 +42,26 @@ const home = defineCollection({
   }),
 });
 
-export const collections = { home };
+const experience = defineCollection({
+  loader: pages('experience'),
+  schema: z.object({
+    title: z.string(),
+    intro: z.string(),
+    entries: z
+      .array(
+        z.object({
+          /** URL fragment other pages deep-link to. */
+          id: z.string().regex(/^[a-z-]+$/),
+          period: z.string(),
+          company: z.string(),
+          role: z.string(),
+          summary: z.string(),
+          bullets: z.array(z.string()).min(1),
+          tech: z.array(z.string()).min(1),
+        }),
+      )
+      .length(6),
+  }),
+});
+
+export const collections = { home, experience };

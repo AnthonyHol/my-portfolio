@@ -2,6 +2,7 @@
 import { getEntry } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import ProjectCard from '../../components/ProjectCard.astro';
+import Chips from '../../components/Chips.astro';
 import ToolCard from '../../components/ToolCard.astro';
 import { langs, ui, type Lang } from '../../lib/i18n';
 import { withBase } from '../../lib/url';
@@ -14,7 +15,10 @@ const t = ui(lang);
 const entry = await getEntry('home', `${lang}/home`);
 if (!entry) throw new Error(`Missing home content for "${lang}"`);
 const { hero, work, stack, tools } = entry.data;
-const cardHref = (key: string) => withBase(`/${lang}/${key}/`);
+const cardHref = (key: string) => {
+  const [page, fragment] = key.split('#');
+  return withBase(`/${lang}/${page}/`) + (fragment ? `#${fragment}` : '');
+};
 const cardLabel = (key: string) => (key.startsWith('case/') ? t.card.readCase : t.card.seeExperience);
 ---
 <Base title="Anton Kholkin — Python backend developer" description={hero.intro} lang={lang} path="/">
@@ -51,7 +55,7 @@ const cardLabel = (key: string) => (key.startsWith('case/') ? t.card.readCase : 
         {stack.groups.map((g) => (
           <div class="stack-group">
             <div class="gname">{g.name}</div>
-            <ul>{g.items.map((i) => <li>{i}</li>)}</ul>
+            <Chips items={g.items} />
           </div>
         ))}
       </div>
@@ -79,8 +83,6 @@ const cardLabel = (key: string) => (key.startsWith('case/') ? t.card.readCase : 
   .groups { display: flex; flex-wrap: wrap; gap: 32px 48px; }
   .stack-group { flex: 1 1 220px; }
   .gname { font-weight: 500; margin-bottom: 12px; }
-  ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
-  li { background: var(--chip); border-radius: 12px; padding: 4px 12px; font-size: 15px; font-weight: 500; }
   .tools-intro { font-size: 19px; max-width: 640px; margin: -12px 0 28px; color: var(--muted); }
   .tools { display: flex; flex-wrap: wrap; gap: 24px; }
   @media (max-width: 640px) { h1 { font-size: 40px; } }

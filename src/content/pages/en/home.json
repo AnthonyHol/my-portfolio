@@ -22,7 +22,7 @@
       "id": "clickhouse",
       "title": "ClickHouse optimization",
       "text": "Optimized queries over millions of rows, so analytics now covers 30 days instead of 7.",
-      "href": "experience",
+      "href": "experience#adwile",
       "color": "#E6DEF3",
       "metric": {
         "value": "50 s → 5–7 s",
@@ -34,7 +34,7 @@
       "id": "data-exchange",
       "title": "Data exchange platform",
       "text": "Aggregates data, processes it and delivers it to partners, from near-real-time exchange to hourly sync.",
-      "href": "experience",
+      "href": "experience#kan-avto-data-exchange",
       "color": "#E1E7FF",
       "metric": {
         "value": "100+ APIs",
@@ -46,7 +46,7 @@
       "id": "llm-classification",
       "title": "LLM domain classification",
       "text": "A GPT-based system that checks a domain’s safety and sorts it into 40+ categories.",
-      "href": "experience",
+      "href": "experience#youtarget",
       "color": "#FBF3C4",
       "metric": {
         "value": "85% accuracy",
@@ -58,7 +58,7 @@
       "id": "cicd",
       "title": "CI/CD, logging and tracing",
       "text": "GitLab CI/CD pipelines, centralized logging with ELK and distributed tracing with OpenTelemetry.",
-      "href": "experience",
+      "href": "experience#kan-avto-data-exchange",
       "color": "#D6F2E8",
       "metric": {
         "value": "30 min → 1 min",
@@ -70,7 +70,7 @@
       "id": "accident-detection",
       "title": "Real-time accident detection",
       "text": "A redesigned computer vision service that spots road accidents in live camera video.",
-      "href": "experience",
+      "href": "experience#road-safety",
       "color": "#DAEAFB",
       "metric": {
         "value": "~20x faster",

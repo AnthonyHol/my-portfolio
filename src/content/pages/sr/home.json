@@ -22,7 +22,7 @@
       "id": "clickhouse",
       "title": "Optimizacija ClickHouse-a",
       "text": "Optimizovani upiti nad milionima redova, pa analitika sada pokriva 30 dana umesto 7.",
-      "href": "experience",
+      "href": "experience#adwile",
       "color": "#E6DEF3",
       "metric": {
         "value": "50 s → 5–7 s",
@@ -34,7 +34,7 @@
       "id": "data-exchange",
       "title": "Platforma za razmenu podataka",
       "text": "Prikuplja podatke, obrađuje ih i isporučuje partnerima, od razmene skoro u realnom vremenu do satne sinhronizacije.",
-      "href": "experience",
+      "href": "experience#kan-avto-data-exchange",
       "color": "#E1E7FF",
       "metric": {
         "value": "100+ API-ja",
@@ -46,7 +46,7 @@
       "id": "llm-classification",
       "title": "LLM klasifikacija domena",
       "text": "Sistem zasnovan na GPT-u koji proverava bezbednost domena i razvrstava ga u 40+ kategorija.",
-      "href": "experience",
+      "href": "experience#youtarget",
       "color": "#FBF3C4",
       "metric": {
         "value": "85% tačnosti",
@@ -58,7 +58,7 @@
       "id": "cicd",
       "title": "CI/CD, logovanje i tracing",
       "text": "GitLab CI/CD pipeline-ovi, centralizovano logovanje pomoću ELK-a i distribuirani tracing pomoću OpenTelemetry-ja.",
-      "href": "experience",
+      "href": "experience#kan-avto-data-exchange",
       "color": "#D6F2E8",
       "metric": {
         "value": "30 min → 1 min",
@@ -70,7 +70,7 @@
       "id": "accident-detection",
       "title": "Detekcija nezgoda u realnom vremenu",
       "text": "Redizajniran servis računarske vizije koji prepoznaje saobraćajne nezgode u video prenosu uživo.",
-      "href": "experience",
+      "href": "experience#road-safety",
       "color": "#DAEAFB",
       "metric": {
         "value": "~20x brže",

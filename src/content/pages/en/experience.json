@@ -1,0 +1,156 @@
+{
+  "title": "Experience",
+  "intro": "Five companies since 2023: computer vision, data exchange, and now analytics and LLM services.",
+  "entries": [
+    {
+      "id": "youtarget",
+      "period": "Jan 2026 – now",
+      "company": "Youtarget",
+      "role": "Python Backend Developer, contractor (sole proprietor, Serbia)",
+      "summary": "AdTech company operating a global, self-serve ad network that enables advertisers to launch and optimize campaigns and publishers to monetize their web traffic. The company reports more than 13 billion ad impressions per day worldwide.",
+      "bullets": [
+        "Removed N+1 queries and fixed HTTP 524 errors on 75,000+ records. Latency is 6–7x lower and failures are down 7%.",
+        "Built an LLM service that classifies domains with GPT prompts enriched by search results, with Langfuse observability. It classified 1,000+ domains at 85% accuracy and processes 400 priority domains weekly.",
+        "Built the backend for a self-service publisher portal: ad settings, performance analytics and billing documents without an account manager.",
+        "Built an internal transactional email service for more than five user portals. Automated sender domain setup and verification in Amazon SES by provisioning DNS records in Cloudflare. Migrated email delivery from Resend to Amazon SES, reducing direct sending costs by an estimated 95%.",
+        "Identified and promptly remediated security vulnerabilities while profiling backend services, reducing the risk of unauthorized access to sensitive data."
+      ],
+      "tech": [
+        "Python",
+        "Django",
+        "FastAPI",
+        "MySQL",
+        "LangChain",
+        "Langfuse",
+        "Celery",
+        "Claude Code"
+      ]
+    },
+    {
+      "id": "kan-avto-mobile",
+      "period": "Oct 2025 – Jan 2026",
+      "company": "KAN AVTO Group",
+      "role": "Mobile and backend developer, freelance project",
+      "summary": "Kan Family is an internal app used by 2,500 employees to access company news, benefits, and documents and submit requests.",
+      "bullets": [
+        "HR and Accounting received 31% fewer inquiries in the six months after launch than in the six months before.",
+        "Led development from requirements and UX prototypes through delivery of the iOS and Android app and its web admin portal.",
+        "Consolidated 10 microservices into a single FastAPI backend, reducing average API latency by 20% while preserving existing API contracts.",
+        "Developed the whole project with spec-driven development (SDD, OpenSpec), using Claude Code and Codex CLI as AI coding assistants."
+      ],
+      "tech": [
+        "React Native",
+        "Expo",
+        "React",
+        "TypeScript",
+        "FastAPI",
+        "PostgreSQL",
+        "Kafka",
+        "Keycloak",
+        "MinIO",
+        "Firebase",
+        "OpenTelemetry",
+        "Grafana",
+        "Docker",
+        "Claude Code",
+        "Codex CLI",
+        "SDD"
+      ]
+    },
+    {
+      "id": "adwile",
+      "period": "Mar 2025 – Nov 2025",
+      "company": "Adwile",
+      "role": "Python Backend Developer, full-time",
+      "summary": "Product-focused AdTech company operating one of the largest web traffic exchange platforms in Russia. Its products reach 90 million users per month, and its advertising network ranks in the top three in Russia.",
+      "bullets": [
+        "Designed and built the API for a unified report builder with configurable metrics, filters and groupings, period-over-period comparisons, nested reports, templates, currency conversion and XLSX/CSV export. Report time dropped from 15–16 minutes to 1–3 seconds.",
+        "Optimized ClickHouse queries: the analytics window grew from 7 to 30 days, and p95 response time fell from over 50 seconds to 5–7 seconds.",
+        "Modernized services with OpenTelemetry and Grafana, Django 5.2+ and Pydantic 2.11, uv, Ruff in place of Black, Flake8 and isort, and a service layer for Celery logic."
+      ],
+      "tech": [
+        "Python",
+        "Django",
+        "ClickHouse",
+        "MySQL",
+        "Celery",
+        "OpenTelemetry",
+        "Grafana",
+        "Claude Code"
+      ]
+    },
+    {
+      "id": "kan-avto-data-exchange",
+      "period": "Nov 2023 – Apr 2025",
+      "company": "KAN AVTO Group",
+      "role": "Python Backend Developer, part-time, Apr 2025",
+      "summary": "One of Russia’s largest regional automotive retailers, in the top 10 dealer groups, with about 1 million vehicles sold over 20 years.",
+      "bullets": [
+        "Led a team of three backend developers and built a FastAPI data exchange platform with 100+ external API integrations, from near-real-time exchange at about 1 second to hourly scheduled sync.",
+        "Built async export, scheduling and orchestration services that send data to 100+ external APIs, about 20,000 requests per hour, with controls for frequency, timing and filtering.",
+        "Cut deployment time from about 30 minutes to 1 minute with GitLab CI/CD, and added centralized logging (ELK) and distributed tracing (OpenTelemetry).",
+        "Built a Django REST Framework API on PostgreSQL and Kafka that aggregates data from a legacy system, cutting average retrieval time 10x.",
+        "With Claude Code and Codex, built a React operations interface to monitor exports, resolve errors and manage exports without developers or analysts."
+      ],
+      "tech": [
+        "Python",
+        "FastAPI",
+        "Django REST Framework",
+        "PostgreSQL",
+        "Kafka",
+        "RabbitMQ",
+        "Keycloak",
+        "GitLab CI/CD",
+        "OpenTelemetry",
+        "ELK"
+      ]
+    },
+    {
+      "id": "road-safety",
+      "period": "Feb 2023 – Mar 2025",
+      "company": "Road Safety Research Center",
+      "role": "Python Backend Developer, full-time until Nov 2023, then part-time",
+      "summary": "Research and engineering organization building systems for traffic monitoring, real-time video analysis and vehicle classification. Tatarstan, Russia.",
+      "bullets": [
+        "Led the redesign of the vehicle recognition and classification service as primary Python developer: new architecture, FastAPI backend, trained models, containers and tests. About 20x faster with fewer GPUs.",
+        "Co-designed a road-event detection and video analytics service in a team of three. A multiprocessing architecture processes video from 20 cameras in real time.",
+        "Designed the architecture and backend of a RAG service that writes answers, summaries and reports from an internal document base. It runs on 2 × NVIDIA V100 and makes research up to 10x faster.",
+        "Built APIs for document management, task tracking and traffic-accident hotspot reports, with PDF generation, JWT authentication and OpenStreetMap visualization."
+      ],
+      "tech": [
+        "Python",
+        "FastAPI",
+        "Django",
+        "PostgreSQL",
+        "Qdrant",
+        "RAG",
+        "Ollama",
+        "MinIO / S3",
+        "PyTorch",
+        "OpenCV",
+        "Docker"
+      ]
+    },
+    {
+      "id": "stackers",
+      "period": "May – Aug 2023",
+      "company": "Stackers / Flatstack",
+      "role": "Python Backend Developer, intern",
+      "summary": "",
+      "bullets": [
+        "Built the FastAPI backend for an employee assessment platform: data model and REST API on PostgreSQL and SQLAlchemy.",
+        "Added invitations with Redis-backed tokens and sign-in by password or OAuth 2.0.",
+        "Integrated MinIO storage through aioboto3 and wrote integration tests for the API."
+      ],
+      "tech": [
+        "Python",
+        "FastAPI",
+        "PostgreSQL",
+        "SQLAlchemy",
+        "Redis",
+        "MinIO",
+        "pytest"
+      ]
+    }
+  ]
+}

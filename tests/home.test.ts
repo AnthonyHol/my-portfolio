@@ -30,7 +30,7 @@ describe.each(['en', 'sr'] as const)('home (%s)', (lang) => {
     const hrefs = [...html.matchAll(/<a[^>]*class="[^"]*\bpcard\b[^"]*"[^>]*href="([^"]+)"|<a[^>]*href="([^"]+)"[^>]*class="[^"]*\bpcard\b/g)].map((m) => m[1] ?? m[2]);
     expect(hrefs).toHaveLength(6);
     expect(hrefs[0]).toMatch(new RegExp(`/${lang}/case/unified-report-builder/$`));
-    for (const h of hrefs.slice(1)) expect(h).toMatch(new RegExp(`/${lang}/experience/$`));
+    for (const h of hrefs.slice(1)) expect(h).toMatch(new RegExp(`/${lang}/experience/(#[a-z-]+)?$`));
   });
 });
 
