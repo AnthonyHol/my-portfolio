@@ -7,5 +7,6 @@ export const sr: UiStrings = {
   cv: { download: 'Preuzmi CV' },
   card: { readCase: 'Pročitaj studiju slučaja', seeExperience: 'Pogledaj iskustvo' },
   home: { workTitle: 'Izabrani radovi', stackTitle: 'Sa čim radim' },
+  contact: { title: 'Kontakt', intro: 'Želite da razgovaramo o backend, data ili LLM sistemima? Pišite mi.', email: 'Email', linkedin: 'LinkedIn', github: 'GitHub' },
   notFound: { title: 'Stranica nije pronađena', home: 'Nazad na početnu' },
 };

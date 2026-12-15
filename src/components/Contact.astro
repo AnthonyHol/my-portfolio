@@ -1,0 +1,29 @@
+---
+import { ui, type Lang } from '../lib/i18n';
+import CvLink from './CvLink.astro';
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const t = ui(lang);
+// TODO-CONTACT: replace placeholder links once the owner supplies real ones.
+const links = [
+  { label: t.contact.email, href: 'mailto:you@example.com' },
+  { label: t.contact.linkedin, href: 'https://www.linkedin.com/in/your-profile' },
+  { label: t.contact.github, href: 'https://github.com/your-profile' },
+];
+---
+<section id="contact" class="wrap contact" aria-labelledby="contact-title">
+  <h2 id="contact-title">{t.contact.title}</h2>
+  <p>{t.contact.intro}</p>
+  <ul>
+    {links.map((l) => <li><a href={l.href}>{l.label}</a></li>)}
+    <li><CvLink lang={lang} /></li>
+  </ul>
+</section>
+<style>
+  .contact { margin-top: 96px; padding-top: 48px; padding-bottom: 48px; border-top: 1px solid var(--border); }
+  h2 { font-size: 32px; margin: 0 0 12px; }
+  p { margin: 0 0 20px; color: var(--muted); }
+  ul { display: flex; flex-wrap: wrap; gap: 8px 28px; margin: 0; padding: 0; list-style: none; font-weight: 500; }
+  li:empty { display: none; }
+</style>

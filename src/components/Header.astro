@@ -1,0 +1,34 @@
+---
+import { ui, type Lang } from '../lib/i18n';
+import { withBase } from '../lib/url';
+import LangSwitcher from './LangSwitcher.astro';
+
+interface Props { lang: Lang; path: string }
+const { lang, path } = Astro.props;
+const t = ui(lang);
+const items = [
+  { key: 'home', href: withBase(`/${lang}/`), label: t.nav.home, current: path === '/' },
+  { key: 'experience', href: withBase(`/${lang}/experience/`), label: t.nav.experience, current: path === '/experience/' },
+  { key: 'about', href: withBase(`/${lang}/about/`), label: t.nav.about, current: path === '/about/' },
+  { key: 'contact', href: '#contact', label: t.nav.contact, current: false },
+];
+---
+<header class="wrap bar">
+  <a class="logo" href={withBase(`/${lang}/`)}>cv.</a>
+  <div class="right">
+    <nav aria-label={t.nav.label}>
+      {items.map((i) => (
+        <a href={i.href} aria-current={i.current ? 'page' : undefined} class:list={{ current: i.current }}>{i.label}</a>
+      ))}
+    </nav>
+    <LangSwitcher lang={lang} path={path} />
+  </div>
+</header>
+<style>
+  .bar { display: flex; flex-wrap: wrap; gap: 8px 32px; align-items: center; justify-content: space-between; padding-top: 24px; padding-bottom: 24px; }
+  .logo { font-weight: 700; font-size: 22px; color: var(--ink); text-decoration: none; }
+  .right { display: flex; flex-wrap: wrap; align-items: center; gap: 0 32px; }
+  nav { display: flex; flex-wrap: wrap; gap: 0 28px; font-size: 17px; font-weight: 500; }
+  nav a { color: var(--ink); text-decoration: none; padding: 10px 0; border-bottom: 2px solid transparent; }
+  nav a.current { border-bottom-color: var(--accent); }
+</style>

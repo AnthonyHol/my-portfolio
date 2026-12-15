@@ -1,0 +1,12 @@
+---
+import Base from '../../layouts/Base.astro';
+import { langs, type Lang } from '../../lib/i18n';
+
+export function getStaticPaths() {
+  return langs.map((lang) => ({ params: { lang } }));
+}
+const lang = Astro.params.lang as Lang;
+---
+<Base title="Anton Kholkin" description="Portfolio" lang={lang} path="/">
+  <main class="wrap"><h1>Placeholder</h1></main>
+</Base>

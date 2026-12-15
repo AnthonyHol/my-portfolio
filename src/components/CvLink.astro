@@ -1,0 +1,12 @@
+---
+import { existsSync } from 'node:fs';
+import { ui, type Lang } from '../lib/i18n';
+import { withBase } from '../lib/url';
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const file = `anton-kholkin-cv-${lang}.pdf`;
+// Render only when the PDF is really shipped, so the page never links to a 404.
+const exists = existsSync(`public/cv/${file}`);
+---
+{exists && <a href={withBase(`/cv/${file}`)} download>{ui(lang).cv.download}</a>}
