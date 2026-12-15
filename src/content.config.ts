@@ -1,0 +1,45 @@
+import { defineCollection } from 'astro:content';
+import { glob } from 'astro/loaders';
+import { z } from 'astro/zod';
+
+const pages = (name: string) => glob({ base: './src/content/pages', pattern: `*/${name}.json` });
+
+const metric = z.object({ value: z.string(), label: z.string() });
+
+export const illustrations = [
+  'report-builder',
+  'clickhouse',
+  'data-exchange',
+  'llm-classification',
+  'cicd',
+  'accident-detection',
+] as const;
+
+const home = defineCollection({
+  loader: pages('home'),
+  schema: z.object({
+    hero: z.object({ title: z.string(), intro: z.string(), location: z.string(), portraitAlt: z.string() }),
+    work: z
+      .array(
+        z.object({
+          id: z.string(),
+          title: z.string(),
+          text: z.string(),
+          /** Page key under the language prefix, e.g. "experience" or "case/unified-report-builder". */
+          href: z.string(),
+          color: z.string().regex(/^#[0-9A-F]{6}$/),
+          metric,
+          illustration: z.enum(illustrations),
+        }),
+      )
+      .length(6),
+    stack: z.object({ groups: z.array(z.object({ name: z.string(), items: z.array(z.string()).min(1) })).length(4) }),
+    tools: z.object({
+      title: z.string(),
+      intro: z.string(),
+      items: z.array(z.object({ id: z.string(), title: z.string(), text: z.string(), color: z.string() })).length(6),
+    }),
+  }),
+});
+
+export const collections = { home };

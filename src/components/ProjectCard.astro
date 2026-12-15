@@ -1,0 +1,54 @@
+---
+import ReportBuilder from './illustrations/ReportBuilder.astro';
+import Clickhouse from './illustrations/Clickhouse.astro';
+import DataExchange from './illustrations/DataExchange.astro';
+import LlmClassification from './illustrations/LlmClassification.astro';
+import Cicd from './illustrations/Cicd.astro';
+import AccidentDetection from './illustrations/AccidentDetection.astro';
+
+interface Props {
+  title: string;
+  text: string;
+  /** Final, base-prefixed URL. */
+  href: string;
+  linkLabel: string;
+  metric: { value: string; label: string };
+  color: string;
+  illustration: 'report-builder' | 'clickhouse' | 'data-exchange' | 'llm-classification' | 'cicd' | 'accident-detection';
+}
+const { title, text, href, linkLabel, metric, color, illustration } = Astro.props;
+const Art = {
+  'report-builder': ReportBuilder,
+  clickhouse: Clickhouse,
+  'data-exchange': DataExchange,
+  'llm-classification': LlmClassification,
+  cicd: Cicd,
+  'accident-detection': AccidentDetection,
+}[illustration];
+---
+<a class="pcard" href={href} style={`background:${color}`}>
+  <div class="copy">
+    <h3 class="ttl">{title}</h3>
+    <p>{text}</p>
+    <span class="more">{linkLabel} <span class="arr" aria-hidden="true">→</span></span>
+  </div>
+  <div class="art"><Art /></div>
+  <span class="pill"><b>{metric.value}</b><span>{metric.label}</span></span>
+</a>
+<style>
+  .pcard { flex: 1 1 440px; position: relative; display: block; height: 540px; overflow: hidden; border-radius: 16px; color: var(--ink); text-decoration: none; }
+  .pcard:hover { color: var(--ink); }
+  .pcard:focus-visible { outline-offset: 6px; border-radius: 16px; }
+  .copy { padding: 36px 40px 0; position: relative; z-index: 1; }
+  .ttl { font-size: 32px; line-height: 1.15; margin: 0 0 12px; transition: color 0.15s; }
+  .pcard:hover .ttl { color: var(--accent); }
+  p { font-size: 18px; line-height: 1.5; margin: 0 0 16px; max-width: 420px; }
+  .more { font-weight: 500; font-size: 17px; }
+  .arr { display: inline-block; transition: transform 0.15s; }
+  .pcard:hover .arr { transform: translateX(4px); }
+  .art { position: absolute; left: 40px; right: 40px; bottom: 0; height: 250px; }
+  .art :global(svg) { width: 100%; height: 100%; display: block; }
+  .pill { position: absolute; left: 40px; bottom: 232px; z-index: 2; display: inline-flex; align-items: baseline; gap: 10px; background: var(--ink); color: var(--white); border-radius: 999px; padding: 9px 20px; }
+  .pill b { font-size: 20px; letter-spacing: -0.01em; }
+  .pill span { font-size: 14px; color: #d9dce5; }
+</style>
