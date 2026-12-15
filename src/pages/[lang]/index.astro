@@ -21,7 +21,7 @@ const cardHref = (key: string) => {
 };
 const cardLabel = (key: string) => (key.startsWith('case/') ? t.card.readCase : t.card.seeExperience);
 ---
-<Base title="Anton Kholkin — Python backend developer" description={hero.intro} lang={lang} path="/">
+<Base title={`${t.site.name} — Python backend developer`} description={hero.intro} lang={lang} path="/">
   <main class="wrap">
     <section class="hero">
       <div class="lead">

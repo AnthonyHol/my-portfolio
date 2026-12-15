@@ -2,6 +2,7 @@ import type { UiStrings } from './ui';
 
 export const en: UiStrings = {
   nav: { label: 'Main', home: 'Home', experience: 'Experience', about: 'About', contact: 'Contact' },
+  site: { name: 'Anton Kholkin' },
   lang: { label: 'Language' },
   cv: { download: 'Download CV' },
   card: { readCase: 'Read case study', seeExperience: 'See experience' },

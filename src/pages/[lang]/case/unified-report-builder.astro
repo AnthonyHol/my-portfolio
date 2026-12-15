@@ -1,7 +1,7 @@
 ---
 import { getEntry } from 'astro:content';
 import Base from '../../../layouts/Base.astro';
-import { langs, type Lang } from '../../../lib/i18n';
+import { langs, ui, type Lang } from '../../../lib/i18n';
 import { withBase } from '../../../lib/url';
 
 export function getStaticPaths() {
@@ -12,7 +12,7 @@ const entry = await getEntry('caseStudy', `${lang}/case`);
 if (!entry) throw new Error(`Missing case study content for "${lang}"`);
 const c = entry.data;
 ---
-<Base title={`${c.title} — Anton Kholkin`} description={c.intro} lang={lang} path="/case/unified-report-builder/">
+<Base title={`${c.title} — ${ui(lang).site.name}`} description={c.intro} lang={lang} path="/case/unified-report-builder/">
   <main class="wrap">
     <section class="head">
       <a class="back" href={withBase(`/${lang}/experience/`)}>{c.back}</a>

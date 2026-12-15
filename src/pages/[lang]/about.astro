@@ -2,7 +2,7 @@
 import { getEntry } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import CvLink from '../../components/CvLink.astro';
-import { langs, type Lang } from '../../lib/i18n';
+import { langs, ui, type Lang } from '../../lib/i18n';
 import { withBase } from '../../lib/url';
 
 export function getStaticPaths() {
@@ -13,7 +13,7 @@ const entry = await getEntry('about', `${lang}/about`);
 if (!entry) throw new Error(`Missing about content for "${lang}"`);
 const { hero, results, education, certifications, employers } = entry.data;
 ---
-<Base title={`${hero.title} — Anton Kholkin`} description={hero.paragraphs[0]} lang={lang} path="/about/">
+<Base title={`${hero.title} — ${ui(lang).site.name}`} description={hero.paragraphs[0]} lang={lang} path="/about/">
   <main class="wrap">
     <section class="hero">
       <img src={withBase('/images/portrait.webp')} alt={hero.portraitAlt} width="320" height="400" />

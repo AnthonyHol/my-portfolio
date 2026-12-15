@@ -1,6 +1,6 @@
 {
   "hero": {
-    "title": "Ja sam Anton Kholkin, Python backend programer.",
+    "title": "Ja sam Anton Holkin, Python backend programer.",
     "location": "Živim u Novom Sadu, Srbija.",
     "paragraphs": [
       "Imam 3+ godine iskustva u izgradnji i optimizaciji sistema zasnovanih na API-jima, analitičkih servisa i platformi za integraciju podataka.",
@@ -8,7 +8,7 @@
       "Najefikasniji sam tamo gde su važni performanse, pouzdanost i jasan dizajn sistema. Volim da složene tokove rada pretvaram u održive backend servise, da pronalazim i uklanjam uska grla i da vodim rešenje od arhitekture i implementacije do deploy-a i observability-ja.",
       "Zanimaju me pozicije Python Backend Developer i Backend Engineer u kojima se radi sa visokoperformansnim API-jima, distribuiranim sistemima, aplikacijama intenzivnim po podacima i praktičnim AI integracijama."
     ],
-    "portraitAlt": "Portret Antona Kholkina"
+    "portraitAlt": "Portret Antona Holkina"
   },
   "results": {
     "title": "Izabrani rezultati",

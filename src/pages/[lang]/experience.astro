@@ -2,7 +2,7 @@
 import { getEntry } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import Chips from '../../components/Chips.astro';
-import { langs, type Lang } from '../../lib/i18n';
+import { langs, ui, type Lang } from '../../lib/i18n';
 
 export function getStaticPaths() {
   return langs.map((lang) => ({ params: { lang } }));
@@ -12,7 +12,7 @@ const entry = await getEntry('experience', `${lang}/experience`);
 if (!entry) throw new Error(`Missing experience content for "${lang}"`);
 const { title, intro, entries } = entry.data;
 ---
-<Base title={`${title} — Anton Kholkin`} description={intro} lang={lang} path="/experience/">
+<Base title={`${title} — ${ui(lang).site.name}`} description={intro} lang={lang} path="/experience/">
   <main class="wrap">
     <section class="head">
       <h1>{title}</h1>

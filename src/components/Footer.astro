@@ -1,7 +1,11 @@
 ---
+import { ui, type Lang } from '../lib/i18n';
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
 const year = new Date().getFullYear();
 ---
-<footer class="wrap">© {year} Anton Kholkin</footer>
+<footer class="wrap">© {year} {ui(lang).site.name}</footer>
 <style>
   footer { padding-top: 16px; padding-bottom: 40px; color: var(--muted); font-size: 15px; }
 </style>
