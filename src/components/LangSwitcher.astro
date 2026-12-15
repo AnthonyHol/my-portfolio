@@ -24,7 +24,7 @@ const t = ui(lang);
   .lang { position: relative; }
   summary {
     list-style: none; display: flex; align-items: center; gap: 6px; cursor: pointer;
-    font-size: 17px; font-weight: 500; color: var(--ink); padding: 10px 0;
+    font-size: 17px; font-weight: 500; color: var(--ink); padding: 10px 0; border-bottom: 2px solid transparent;
   }
   summary::-webkit-details-marker { display: none; }
   ul {
@@ -37,5 +37,5 @@ const t = ui(lang);
     color: var(--ink); text-decoration: none;
   }
   a b { width: 24px; }
-  a:hover, a.current { background: var(--surface); color: var(--ink); }
+  a:hover, a.current { background: var(--chip); color: var(--ink); }
 </style>
