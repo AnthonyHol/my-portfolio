@@ -77,4 +77,25 @@ const caseStudy = defineCollection({
   }),
 });
 
-export const collections = { home, experience, caseStudy };
+const credential = z.object({ title: z.string(), period: z.string(), org: z.string(), note: z.string() });
+
+const about = defineCollection({
+  loader: pages('about'),
+  schema: z.object({
+    hero: z.object({
+      title: z.string(),
+      location: z.string(),
+      paragraphs: z.array(z.string()).min(1),
+      portraitAlt: z.string(),
+    }),
+    results: z.object({ title: z.string(), items: z.array(z.string()).min(1) }),
+    education: z.object({ title: z.string(), items: z.array(credential).min(1) }),
+    certifications: z.object({ title: z.string(), items: z.array(credential).min(1) }),
+    employers: z.object({
+      title: z.string(),
+      items: z.array(z.object({ name: z.string(), note: z.string().optional(), period: z.string() })).min(1),
+    }),
+  }),
+});
+
+export const collections = { home, experience, caseStudy, about };

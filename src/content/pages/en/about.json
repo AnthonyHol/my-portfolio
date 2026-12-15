@@ -1,0 +1,88 @@
+{
+  "hero": {
+    "title": "I'm Anton Kholkin, a Python backend developer.",
+    "location": "Based in Novi Sad, Serbia.",
+    "paragraphs": [
+      "I have 3+ years of experience building and optimizing API-driven systems, analytics services and data integration platforms.",
+      "My core stack is Python, FastAPI, Django, PostgreSQL, ClickHouse and Kafka. I work across backend architecture, REST API design, asynchronous processing, database performance, automated testing, CI/CD and observability.",
+      "I'm most effective where performance, reliability and clear system design matter. I like turning complex workflows into maintainable backend services, finding and removing bottlenecks, and owning a solution from architecture and implementation through deployment and observability.",
+      "I'm interested in Python Backend Developer and Backend Engineer roles with high-performance APIs, distributed systems, data-intensive applications and practical AI integrations."
+    ],
+    "portraitAlt": "Portrait of Anton Kholkin"
+  },
+  "results": {
+    "title": "Selected results",
+    "items": [
+      "Reduced report generation time from 15–16 minutes to 1–3 seconds.",
+      "Extended the ClickHouse analytics window from 7 to 30 days while cutting p95 response time from 50+ seconds to 5–7 seconds.",
+      "Led a three-developer backend team and helped scale a data exchange platform to 100+ external API integrations and about 20,000 requests per hour.",
+      "Redesigned a computer vision service for about 20x higher performance with lower GPU requirements.",
+      "Built production-oriented LLM and RAG solutions, including a GPT-powered domain classifier that processed 1,000+ domains at 85% accuracy."
+    ]
+  },
+  "education": {
+    "title": "Education",
+    "items": [
+      {
+        "title": "Master's degree, Information Systems and Technologies",
+        "period": "Sep 2023 – Aug 2025",
+        "org": "Kazan National Research Technical University named after A.N.Tupolev – KAI",
+        "note": "Diploma with honors"
+      },
+      {
+        "title": "Bachelor's degree, Information Systems and Technologies",
+        "period": "Sep 2019 – Aug 2023",
+        "org": "Kazan National Research Technical University named after A.N.Tupolev – KAI",
+        "note": "Diploma with honors"
+      },
+      {
+        "title": "Python Developer",
+        "period": "",
+        "org": "Yandex School of Data Analysis (YSDA), Yandex LLC",
+        "note": "Additional education"
+      }
+    ]
+  },
+  "certifications": {
+    "title": "Certifications",
+    "items": [
+      {
+        "title": "Professional Retraining Diploma in Information Systems and Technologies",
+        "period": "Sep 2022 – Aug 2023",
+        "org": "Kazan National Research Technical University named after A.N.Tupolev – KAI",
+        "note": "Credential ID 162410072897"
+      }
+    ]
+  },
+  "employers": {
+    "title": "Where I've worked",
+    "items": [
+      {
+        "name": "Youtarget",
+        "note": "contractor, via sole proprietorship in Serbia",
+        "period": "Jan 2026 – now"
+      },
+      {
+        "name": "KAN AVTO Group",
+        "note": "freelance project",
+        "period": "Oct 2025 – Jan 2026"
+      },
+      {
+        "name": "Adwile",
+        "period": "Mar 2025 – Nov 2025"
+      },
+      {
+        "name": "KAN AVTO Group",
+        "period": "Nov 2023 – Apr 2025"
+      },
+      {
+        "name": "Road Safety Research Center",
+        "period": "Feb 2023 – Mar 2025"
+      },
+      {
+        "name": "Stackers / Flatstack",
+        "period": "May – Aug 2023"
+      }
+    ]
+  }
+}
