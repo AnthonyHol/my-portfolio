@@ -51,4 +51,12 @@ const Art = {
   .pill { position: absolute; left: 40px; bottom: 232px; z-index: 2; display: inline-flex; align-items: baseline; gap: 10px; background: var(--ink); color: var(--white); border-radius: 999px; padding: 9px 20px; }
   .pill b { font-size: 20px; letter-spacing: -0.01em; }
   .pill span { font-size: 14px; color: #d9dce5; }
+  /* Narrow screens: copy can wrap to many lines, so stack copy, metric and picture instead of overlaying them. */
+  @media (max-width: 640px) {
+    .pcard { display: flex; flex-direction: column; height: auto; min-height: 540px; }
+    .copy { padding: 28px 24px 0; }
+    .pill { position: static; align-self: flex-start; margin: 20px 24px 0; flex-wrap: wrap; }
+    .art { order: 2; position: relative; left: auto; right: auto; bottom: auto; margin: 24px 24px 0; height: 250px; flex: 0 0 auto; }
+    .pcard { padding-bottom: 0; }
+  }
 </style>

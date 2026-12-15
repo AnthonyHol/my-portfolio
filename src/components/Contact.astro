@@ -12,16 +12,19 @@ const links = [
   { label: t.contact.github, href: 'https://github.com/your-profile' },
 ];
 ---
-<section id="contact" class="wrap contact" aria-labelledby="contact-title">
+<section id="contact" class="contact" aria-labelledby="contact-title">
+<div class="wrap inner">
   <h2 id="contact-title">{t.contact.title}</h2>
   <p>{t.contact.intro}</p>
   <ul>
     {links.map((l) => <li><a href={l.href}>{l.label}</a></li>)}
     <li><CvLink lang={lang} /></li>
   </ul>
+</div>
 </section>
 <style>
-  .contact { margin-top: 96px; padding-top: 48px; padding-bottom: 48px; border-top: 1px solid var(--border); }
+  .contact { margin-top: 96px; border-top: 1px solid var(--border); }
+  .inner { padding-top: 48px; padding-bottom: 48px; }
   h2 { font-size: 32px; margin: 0 0 12px; }
   p { margin: 0 0 20px; color: var(--muted); }
   ul { display: flex; flex-wrap: wrap; gap: 8px 28px; margin: 0; padding: 0; list-style: none; font-weight: 500; }
