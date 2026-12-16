@@ -4,7 +4,6 @@ export const en: UiStrings = {
   nav: { label: 'Main', home: 'Home', experience: 'Experience', about: 'About', contact: 'Contact' },
   site: { name: 'Anton Kholkin' },
   lang: { label: 'Language' },
-  cv: { download: 'Download CV' },
   card: { readCase: 'Read case study', seeExperience: 'See experience' },
   home: { workTitle: 'Selected work', stackTitle: 'What I work with' },
   contact: { title: "Let's connect", intro: 'Open to new backend roles and interesting problems. Feel free to write.', linkedin: 'LinkedIn', github: 'GitHub' },

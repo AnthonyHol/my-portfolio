@@ -21,13 +21,8 @@ npm run check      # type check
 | Shared layout, header, footer, contact | `src/layouts/`, `src/components/` |
 | Colors and fonts | `src/styles/tokens.css` |
 | Photo | `public/images/portrait.webp` (original in `design/`, not served) |
-| CV PDF | `public/cv/anton-kholkin-cv-en.pdf`, `anton-kholkin-cv-sr.pdf` |
 
 Every English text needs a Serbian twin: the build fails if a language file or a field is missing. The Serbian copy is a draft until the owner has reviewed it.
-
-### Updating the CV
-
-Replace the PDF in `public/cv/` and keep the file name, so existing links keep working. The "Download CV" link appears only when the file exists. The repository is public, so use a version without phone number or home address.
 
 ## Deploy (GitHub Pages)
 

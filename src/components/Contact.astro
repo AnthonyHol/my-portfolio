@@ -1,7 +1,6 @@
 ---
 import { contact } from '../data/contact';
 import { ui, type Lang } from '../lib/i18n';
-import CvLink from './CvLink.astro';
 
 interface Props { lang: Lang }
 const { lang } = Astro.props;
@@ -18,7 +17,6 @@ const links = [
     <a class="mail" href={`mailto:${contact.email}`}>{contact.email}</a>
     <ul>
       {links.map((l) => <li><a href={l.href}>{l.label}</a></li>)}
-      <li><CvLink lang={lang} /></li>
     </ul>
   </div>
 </section>
@@ -30,5 +28,4 @@ const links = [
   .mail { font-size: 20px; font-weight: 500; overflow-wrap: anywhere; }
   ul { display: flex; flex-wrap: wrap; justify-content: center; gap: 4px 28px; margin: 28px 0 0; padding: 0; list-style: none; font-size: 17px; }
   ul a { display: inline-block; padding: 10px 0; }
-  li:empty { display: none; }
 </style>

@@ -1,4 +1,3 @@
-import { existsSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import { htmlFiles, read } from './helpers';
 
@@ -49,9 +48,7 @@ describe('contact links', () => {
 });
 
 describe('CV link', () => {
-  it('is not rendered while no CV file exists', () => {
-    const hasPdf = existsSync('public/cv/anton-kholkin-cv-en.pdf') || existsSync('public/cv/anton-kholkin-cv-sr.pdf');
-    if (hasPdf) return;
+  it('is not rendered, even if a CV file exists', () => {
     for (const f of htmlFiles()) expect(read(f), f).not.toContain('/cv/');
   });
 });
