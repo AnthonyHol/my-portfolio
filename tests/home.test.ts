@@ -21,9 +21,9 @@ describe.each(['en', 'sr'] as const)('home (%s)', (lang) => {
     for (const c of cards) expect(c.split('</a>')[0]).toContain('<svg');
   });
 
-  it('shows six AI tool cards and four stack groups', () => {
+  it('shows six AI tool cards and five stack groups', () => {
     expect(count(html, 'tool')).toBe(6);
-    expect(count(html, 'stack-group')).toBe(4);
+    expect(count(html, 'stack-group')).toBe(5);
   });
 
   it('links the first card to the case study and the rest to experience', () => {

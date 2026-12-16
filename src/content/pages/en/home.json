@@ -89,6 +89,7 @@
           "Django",
           "DRF",
           "Pydantic",
+          "SQLAlchemy",
           "Celery"
         ]
       },
@@ -100,7 +101,8 @@
           "MySQL",
           "Kafka",
           "RabbitMQ",
-          "Redis"
+          "Redis",
+          "MinIO / S3"
         ]
       },
       {
@@ -126,7 +128,16 @@
           "GitLab CI/CD",
           "Prometheus",
           "OpenTelemetry",
-          "Grafana"
+          "Grafana",
+          "Keycloak"
+        ]
+      },
+      {
+        "name": "Frontend and mobile",
+        "items": [
+          "TypeScript",
+          "React",
+          "React Native"
         ]
       }
     ]
@@ -162,7 +173,7 @@
       {
         "id": "spec-driven-development",
         "title": "Spec-driven development",
-        "text": "Spec first, AI agents build against it.",
+        "text": "Spec first with OpenSpec, AI agents build against it.",
         "color": "#DAEAFB"
       },
       {

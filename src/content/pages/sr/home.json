@@ -89,6 +89,7 @@
           "Django",
           "DRF",
           "Pydantic",
+          "SQLAlchemy",
           "Celery"
         ]
       },
@@ -100,7 +101,8 @@
           "MySQL",
           "Kafka",
           "RabbitMQ",
-          "Redis"
+          "Redis",
+          "MinIO / S3"
         ]
       },
       {
@@ -126,7 +128,16 @@
           "GitLab CI/CD",
           "Prometheus",
           "OpenTelemetry",
-          "Grafana"
+          "Grafana",
+          "Keycloak"
+        ]
+      },
+      {
+        "name": "Frontend i mobilne aplikacije",
+        "items": [
+          "TypeScript",
+          "React",
+          "React Native"
         ]
       }
     ]
@@ -162,7 +173,7 @@
       {
         "id": "spec-driven-development",
         "title": "Razvoj vođen specifikacijom",
-        "text": "Prvo specifikacija, pa AI agenti grade prema njoj.",
+        "text": "Prvo specifikacija u OpenSpec-u, pa AI agenti grade prema njoj.",
         "color": "#DAEAFB"
       },
       {
