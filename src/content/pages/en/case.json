@@ -1,6 +1,6 @@
 {
   "back": "Back to experience",
-  "title": "Unified report builder: from 15 minutes to 1–3 seconds",
+  "title": "Unified report builder: from 15–16 minutes to 1–3 seconds",
   "intro": "One API replaced a set of slow, hard-coded reports for advertising analytics at Adwile.",
   "meta": "Python Backend Developer · 2025 · Python, FastAPI, ClickHouse, MySQL",
   "stats": [
@@ -10,7 +10,7 @@
     },
     {
       "value": "5–7 s",
-      "label": "p95 response time on ClickHouse, down from over 50 seconds"
+      "label": "p95 response time on ClickHouse, down from 50+ seconds"
     },
     {
       "value": "30 days",
@@ -33,8 +33,7 @@
   "did": {
     "title": "What I did",
     "paragraphs": [
-      "I designed and built the API. To make it fast I optimized ClickHouse queries, which also let the analytics window grow from 7 to 30 days.",
-      "Along the way I removed N+1 queries and fixed HTTP 524 timeouts on requests over 75,000 records: latency fell 6–7x and failures fell by 7%."
+      "I designed and built the API. To make it fast I optimized ClickHouse queries, which also let the analytics window grow from 7 to 30 days."
     ]
   }
 }

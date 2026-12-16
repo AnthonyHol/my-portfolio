@@ -10,7 +10,7 @@
       "summary": "AdTech company operating a global, self-serve ad network that enables advertisers to launch and optimize campaigns and publishers to monetize their web traffic. The company reports more than 13 billion ad impressions per day worldwide.",
       "bullets": [
         "Removed N+1 queries and fixed HTTP 524 errors on 75,000+ records. Latency is 6–7x lower and failures are down 7%.",
-        "Built an LLM service that classifies domains with GPT prompts enriched by search results, with Langfuse observability. It classified 1,000+ domains at 85% accuracy and processes 400 priority domains weekly.",
+        "Built an LLM service that checks domain safety and classifies domains into 40+ categories with GPT prompts enriched by search results, with Langfuse observability. It classified 1,000+ domains at 85% accuracy and processes 400 priority domains weekly.",
         "Built the backend for a self-service publisher portal: ad settings, performance analytics and billing documents without an account manager.",
         "Built an internal transactional email service for more than five user portals. Automated sender domain setup and verification in Amazon SES by provisioning DNS records in Cloudflare. Migrated email delivery from Resend to Amazon SES, reducing direct sending costs by an estimated 95%.",
         "Identified and promptly remediated security vulnerabilities while profiling backend services, reducing the risk of unauthorized access to sensitive data."
@@ -30,7 +30,7 @@
       "id": "kan-avto-mobile",
       "period": "Oct 2025 – Jan 2026",
       "company": "KAN AVTO Group",
-      "role": "Mobile and backend developer, freelance project",
+      "role": "Full-Stack Developer, freelance project",
       "summary": "Kan Family is an internal app used by 2,500 employees to access company news, benefits, and documents and submit requests.",
       "bullets": [
         "HR and Accounting received 31% fewer inquiries in the six months after launch than in the six months before.",
@@ -65,7 +65,7 @@
       "summary": "Product-focused AdTech company operating one of the largest web traffic exchange platforms in Russia. Its products reach 90 million users per month, and its advertising network ranks in the top three in Russia.",
       "bullets": [
         "Designed and built the API for a unified report builder with configurable metrics, filters and groupings, period-over-period comparisons, nested reports, templates, currency conversion and XLSX/CSV export. Report time dropped from 15–16 minutes to 1–3 seconds.",
-        "Optimized ClickHouse queries: the analytics window grew from 7 to 30 days, and p95 response time fell from over 50 seconds to 5–7 seconds.",
+        "Optimized ClickHouse queries: the analytics window grew from 7 to 30 days, and p95 response time fell from 50+ seconds to 5–7 seconds.",
         "Modernized services with OpenTelemetry and Grafana, Django 5.2+ and Pydantic 2.11, uv, Ruff in place of Black, Flake8 and isort, and a service layer for Celery logic."
       ],
       "tech": [
@@ -113,7 +113,7 @@
       "summary": "Research and engineering organization building systems for traffic monitoring, real-time video analysis and vehicle classification. Tatarstan, Russia.",
       "bullets": [
         "Led the redesign of the vehicle recognition and classification service as primary Python developer: new architecture, FastAPI backend, trained models, containers and tests. About 20x faster with fewer GPUs.",
-        "Co-designed a road-event detection and video analytics service in a team of three. A multiprocessing architecture processes video from 20 cameras in real time.",
+        "Co-designed a real-time traffic event detection and video analytics service as part of a three-person team. The system processed 20 camera feeds in real time using multiprocessing and achieved 83% detection accuracy on footage from intersections in Kazan, Russia.",
         "Designed the architecture and backend of a RAG service that writes answers, summaries and reports from an internal document base. It runs on 2 × NVIDIA V100 and makes research up to 10x faster.",
         "Built APIs for document management, task tracking and traffic-accident hotspot reports, with PDF generation, JWT authentication and OpenStreetMap visualization."
       ],
