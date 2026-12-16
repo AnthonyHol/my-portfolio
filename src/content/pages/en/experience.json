@@ -86,7 +86,7 @@
       "role": "Python Backend Developer, part-time, Apr 2025",
       "summary": "One of Russia’s largest regional automotive retailers, in the top 10 dealer groups, with about 1 million vehicles sold over 20 years.",
       "bullets": [
-        "Led a team of three backend developers and built a FastAPI data exchange platform with 100+ external API integrations, from near-real-time exchange at about 1 second to hourly scheduled sync.",
+        "Led a team of three backend developers and built a FastAPI data exchange platform with 100+ external API integrations, from near-real-time exchange at about 1 second to scheduled sync.",
         "Built async export, scheduling and orchestration services that send data to 100+ external APIs, about 20,000 requests per hour, with controls for frequency, timing and filtering.",
         "Cut deployment time from about 30 minutes to 1 minute with GitLab CI/CD, and added centralized logging (ELK) and distributed tracing (OpenTelemetry).",
         "Built a Django REST Framework API on PostgreSQL and Kafka that aggregates data from a legacy system, cutting average retrieval time 10x.",

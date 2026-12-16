@@ -86,7 +86,7 @@
       "role": "Python backend programer, skraćeno radno vreme, Apr 2025",
       "summary": "Jedan od najvećih regionalnih auto-trgovaca u Rusiji, među 10 najvećih dilerskih grupa, sa oko milion prodatih vozila u 20 godina.",
       "bullets": [
-        "Vođen tim od tri backend programera i napravljena FastAPI platforma za razmenu podataka sa 100+ spoljnih API integracija, od razmene skoro u realnom vremenu (oko 1 sekunde) do satne zakazane sinhronizacije.",
+        "Vođen tim od tri backend programera i napravljena FastAPI platforma za razmenu podataka sa 100+ spoljnih API integracija, od razmene skoro u realnom vremenu (oko 1 sekunde) do zakazane sinhronizacije.",
         "Napravljeni asinhroni servisi za izvoz, zakazivanje i orkestraciju koji šalju podatke na 100+ spoljnih API-ja, oko 20.000 zahteva na sat, uz kontrolu učestalosti, vremena i filtriranja.",
         "Vreme deploy-a smanjeno je sa oko 30 minuta na 1 minut pomoću GitLab CI/CD-a, a dodati su centralizovano logovanje (ELK) i distribuirani tracing (OpenTelemetry).",
         "Napravljen Django REST Framework API na PostgreSQL-u i Kafki koji agregira podatke iz legacy sistema i skraćuje prosečno vreme dobijanja podataka 10 puta.",

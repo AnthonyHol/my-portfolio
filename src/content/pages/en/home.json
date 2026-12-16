@@ -33,7 +33,7 @@
     {
       "id": "data-exchange",
       "title": "Data exchange platform",
-      "text": "Delivers inventory and sales data from dealerships to distributor systems, from near-real-time updates to hourly syncs.",
+      "text": "Delivers inventory and sales data from dealerships to distributor systems, from near-real-time updates to scheduled syncs.",
       "href": "experience#kan-avto-data-exchange",
       "color": "#E1E7FF",
       "metric": {

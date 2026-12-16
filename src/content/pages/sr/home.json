@@ -33,7 +33,7 @@
     {
       "id": "data-exchange",
       "title": "Platforma za razmenu podataka",
-      "text": "Isporučuje podatke o zalihama i prodaji iz salona automobila u sisteme distributera, od ažuriranja skoro u realnom vremenu do satne sinhronizacije.",
+      "text": "Isporučuje podatke o zalihama i prodaji iz salona automobila u sisteme distributera, od ažuriranja skoro u realnom vremenu do zakazane sinhronizacije.",
       "href": "experience#kan-avto-data-exchange",
       "color": "#E1E7FF",
       "metric": {
