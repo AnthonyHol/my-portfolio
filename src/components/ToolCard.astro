@@ -1,0 +1,17 @@
+---
+import { toolIcons } from './toolIcons';
+
+interface Props { id: string; title: string; text: string; color: string }
+const { id, title, text, color } = Astro.props;
+---
+<div class="tool" style={`background:${color}`}>
+  <div class="icon" set:html={toolIcons[id]} />
+  <h3>{title}</h3>
+  <p>{text}</p>
+</div>
+<style>
+  .tool { flex: 1 1 300px; border-radius: 16px; padding: 24px 28px 26px; box-sizing: border-box; }
+  .icon { width: 48px; height: 48px; border-radius: 14px; background: var(--white); display: flex; align-items: center; justify-content: center; margin-bottom: 18px; }
+  h3 { font-size: 24px; line-height: 1.2; letter-spacing: -0.015em; margin: 0 0 6px; }
+  p { margin: 0; font-size: 16px; line-height: 1.45; color: #3a3f4b; }
+</style>

@@ -141,8 +141,46 @@
       }
     ]
   },
-  "ai": {
-    "title": "AI-assisted development",
-    "text": "Used OpenSpec to define requirements for Kan Family before implementation with Claude Code and Codex CLI."
+  "tools": {
+    "title": "AI tools I work with",
+    "intro": "AI coding assistants and LLM tooling I use in everyday backend work.",
+    "items": [
+      {
+        "id": "claude-code",
+        "title": "Claude Code",
+        "text": "Everyday coding assistant on every recent project.",
+        "color": "#FDE4DC"
+      },
+      {
+        "id": "codex-cli",
+        "title": "Codex CLI",
+        "text": "Used alongside Claude Code.",
+        "color": "#E1E7FF"
+      },
+      {
+        "id": "openrouter",
+        "title": "OpenRouter",
+        "text": "LLMs inside systems to analyze and process data.",
+        "color": "#D6F2E8"
+      },
+      {
+        "id": "ollama",
+        "title": "Ollama",
+        "text": "Open models running locally for RAG systems.",
+        "color": "#E6DEF3"
+      },
+      {
+        "id": "spec-driven-development",
+        "title": "Spec-driven development",
+        "text": "Spec first with OpenSpec, AI agents build against it.",
+        "color": "#DAEAFB"
+      },
+      {
+        "id": "llms-in-production",
+        "title": "LLMs in production",
+        "text": "Domain classifier and RAG, traced with Langfuse.",
+        "color": "#FBF3C4"
+      }
+    ]
   }
 }

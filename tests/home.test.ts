@@ -21,9 +21,8 @@ describe.each(['en', 'sr'] as const)('home (%s)', (lang) => {
     for (const c of cards) expect(c.split('</a>')[0]).toContain('<svg');
   });
 
-  it('shows the AI section without tool cards, and four stack groups', () => {
-    expect(html).toContain('OpenSpec');
-    expect(count(html, 'tool')).toBe(0);
+  it('shows six AI tool cards and four stack groups', () => {
+    expect(count(html, 'tool')).toBe(6);
     expect(count(html, 'stack-group')).toBe(4);
   });
 
