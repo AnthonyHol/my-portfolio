@@ -90,7 +90,10 @@
           "DRF",
           "Pydantic",
           "SQLAlchemy",
-          "Celery"
+          "Celery",
+          "TypeScript",
+          "React",
+          "React Native"
         ]
       },
       {
@@ -130,14 +133,6 @@
           "OpenTelemetry",
           "Grafana",
           "Keycloak"
-        ]
-      },
-      {
-        "name": "Frontend and mobile",
-        "items": [
-          "TypeScript",
-          "React",
-          "React Native"
         ]
       }
     ]

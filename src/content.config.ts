@@ -33,7 +33,7 @@ const home = defineCollection({
         }),
       )
       .length(6),
-    stack: z.object({ groups: z.array(z.object({ name: z.string(), items: z.array(z.string()).min(1) })).length(5) }),
+    stack: z.object({ groups: z.array(z.object({ name: z.string(), items: z.array(z.string()).min(1) })).length(4) }),
     tools: z.object({
       title: z.string(),
       intro: z.string(),
