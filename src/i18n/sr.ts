@@ -7,6 +7,6 @@ export const sr: UiStrings = {
   lang: { label: 'Jezik' },
   card: { readCase: 'Pročitaj studiju slučaja', seeExperience: 'Pogledaj iskustvo' },
   home: { workTitle: 'Izabrani radovi', stackTitle: 'Sa čim radim' },
-  contact: { title: 'Povežimo se', intro: 'Otvoren sam za backend i full-stack pozicije. Takođe pružam usluge razvoja softvera kompanijama, od ideje do lansiranja.', linkedin: 'LinkedIn', github: 'GitHub' },
+  contact: { title: 'Povežimo se', intro: 'Pružam usluge razvoja softvera kompanijama, od ideje do lansiranja. Slobodno mi pišite.', linkedin: 'LinkedIn', github: 'GitHub' },
   notFound: { title: 'Stranica nije pronađena', home: 'Nazad na početnu' },
 };
