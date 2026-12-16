@@ -1,0 +1,37 @@
+{
+  "hero": {
+    "title": "Ja sam Anton Holkin, Python backend programer.",
+    "location": "Živim u Novom Sadu, Srbija.",
+    "paragraphs": [
+      "Imam 3+ godine iskustva u izgradnji i optimizaciji sistema zasnovanih na API-jima, analitičkih servisa i platformi za integraciju podataka.",
+      "Moj glavni stek čine Python, FastAPI, Django, PostgreSQL, ClickHouse i Kafka. Radim na backend arhitekturi, dizajnu REST API-ja, asinhronoj obradi, performansama baza podataka, automatizovanom testiranju, CI/CD-u i observability-ju.",
+      "Zanimaju me pozicije Python Backend Developer i Backend Engineer."
+    ],
+    "portraitAlt": "Portret Antona Holkina"
+  },
+  "results": {
+    "title": "Izabrani rezultati",
+    "items": [
+      "Vreme generisanja izveštaja smanjeno je sa 15–16 minuta na 1–3 sekunde.",
+      "Analitički prozor u ClickHouse-u proširen je sa 7 na 30 dana, a p95 vreme odziva smanjeno sa 50+ sekundi na 5–7 sekundi.",
+      "Vodio sam backend tim od tri programera i pomogao da se platforma za razmenu podataka razvije do 100+ spoljnih API integracija i oko 20.000 zahteva na sat.",
+      "Redizajniran je servis računarske vizije za oko 20 puta veće performanse uz manje zahteve za GPU-ovima.",
+      "Napravljena su produkciono orijentisana LLM i RAG rešenja, uključujući GPT klasifikator domena koji je obradio 1.000+ domena sa 85% tačnosti."
+    ]
+  },
+  "education": {
+    "title": "Obrazovanje",
+    "items": [
+      { "title": "Master studije, Informacioni sistemi i tehnologije", "period": "Sep 2023 – Avg 2025", "org": "Kazanski nacionalni istraživački tehnički univerzitet A. N. Tupoljev – KAI", "note": "Diploma sa odlikom" },
+      { "title": "Osnovne studije, Informacioni sistemi i tehnologije", "period": "Sep 2019 – Avg 2023", "org": "Kazanski nacionalni istraživački tehnički univerzitet A. N. Tupoljev – KAI", "note": "Diploma sa odlikom" },
+      { "title": "Python Developer", "period": "", "org": "Škola za analizu podataka Jandeksa (YSDA), Yandex LLC", "note": "Dodatno obrazovanje" }
+    ]
+  },
+  "certifications": {
+    "title": "Sertifikati",
+    "items": [
+      { "title": "Diploma o stručnoj prekvalifikaciji iz oblasti informacionih sistema i tehnologija", "period": "Sep 2022 – Avg 2023", "org": "Kazanski nacionalni istraživački tehnički univerzitet A. N. Tupoljev – KAI", "note": "ID kvalifikacije 162410072897" }
+    ]
+  },
+  "experienceLink": "Pogledaj moje iskustvo"
+}

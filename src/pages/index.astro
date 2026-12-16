@@ -1,0 +1,16 @@
+---
+import { withBase } from '../lib/url';
+const target = withBase('/en/');
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Anton Kholkin</title>
+    <meta http-equiv="refresh" content={`0; url=${target}`} />
+    <link rel="canonical" href={target} />
+  </head>
+  <body>
+    <a href={target}>Continue to the site</a>
+  </body>
+</html>

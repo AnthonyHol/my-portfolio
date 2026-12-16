@@ -1,0 +1,9 @@
+---
+interface Props { items: string[] }
+const { items } = Astro.props;
+---
+<ul>{items.map((i) => <li>{i}</li>)}</ul>
+<style>
+  ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+  li { background: var(--chip); border-radius: 12px; padding: 4px 12px; font-size: 15px; font-weight: 500; }
+</style>

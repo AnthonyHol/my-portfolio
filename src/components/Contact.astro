@@ -1,0 +1,31 @@
+---
+import { contact } from '../data/contact';
+import { ui, type Lang } from '../lib/i18n';
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const t = ui(lang);
+const links = [
+  { label: t.contact.linkedin, href: contact.linkedin },
+  { label: t.contact.github, href: contact.github },
+];
+---
+<section id="contact" class="contact" aria-labelledby="contact-title">
+  <div class="wrap inner">
+    <h2 id="contact-title">{t.contact.title}</h2>
+    <p>{t.contact.intro}</p>
+    <a class="mail" href={`mailto:${contact.email}`}>{contact.email}</a>
+    <ul>
+      {links.map((l) => <li><a href={l.href}>{l.label}</a></li>)}
+    </ul>
+  </div>
+</section>
+<style>
+  .contact { margin-top: 112px; border-top: 1px solid var(--border); }
+  .inner { padding-top: 72px; padding-bottom: 80px; text-align: center; }
+  h2 { font-size: 32px; margin: 0 0 12px; }
+  p { margin: 0 0 8px; color: var(--muted); }
+  .mail { font-size: 20px; font-weight: 500; overflow-wrap: anywhere; }
+  ul { display: flex; flex-wrap: wrap; justify-content: center; gap: 4px 28px; margin: 28px 0 0; padding: 0; list-style: none; font-size: 17px; }
+  ul a { display: inline-block; padding: 10px 0; }
+</style>

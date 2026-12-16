@@ -1,0 +1,186 @@
+{
+  "hero": {
+    "title": "Python backend developer who makes slow systems fast.",
+    "intro": "I'm Anton Kholkin. I build APIs, data pipelines and LLM services at Youtarget, a global self-serve ad network.",
+    "location": "Based in Novi Sad, Serbia.",
+    "portraitAlt": "Portrait of Anton Kholkin"
+  },
+  "work": [
+    {
+      "id": "report-builder",
+      "title": "Unified report builder",
+      "text": "One API for configurable reports: metrics, filters, groupings, period comparisons, templates and XLSX/CSV export.",
+      "href": "case/unified-report-builder",
+      "color": "#FDE4DC",
+      "metric": {
+        "value": "15–16 min → 1–3 s",
+        "label": "report time"
+      },
+      "illustration": "report-builder"
+    },
+    {
+      "id": "clickhouse",
+      "title": "ClickHouse optimization",
+      "text": "Optimized queries over millions of rows, so analytics now covers 30 days instead of 7.",
+      "href": "experience#adwile",
+      "color": "#E6DEF3",
+      "metric": {
+        "value": "50+ s → 5–7 s",
+        "label": "p95 response time"
+      },
+      "illustration": "clickhouse"
+    },
+    {
+      "id": "data-exchange",
+      "title": "Data exchange platform",
+      "text": "Delivers inventory and sales data from dealerships to distributor systems, from near-real-time updates to scheduled syncs.",
+      "href": "experience#kan-avto-data-exchange",
+      "color": "#E1E7FF",
+      "metric": {
+        "value": "100+ APIs",
+        "label": "external integrations"
+      },
+      "illustration": "data-exchange"
+    },
+    {
+      "id": "llm-classification",
+      "title": "LLM domain classification",
+      "text": "A GPT-based system that checks a domain’s safety and sorts it into 40+ categories.",
+      "href": "experience#youtarget",
+      "color": "#FBF3C4",
+      "metric": {
+        "value": "85% accuracy",
+        "label": "on 1,000+ domains"
+      },
+      "illustration": "llm-classification"
+    },
+    {
+      "id": "cicd",
+      "title": "CI/CD, logging and tracing",
+      "text": "GitLab CI/CD pipelines, centralized logging with ELK and distributed tracing with OpenTelemetry.",
+      "href": "experience#kan-avto-data-exchange",
+      "color": "#D6F2E8",
+      "metric": {
+        "value": "30 min → 1 min",
+        "label": "deployment time"
+      },
+      "illustration": "cicd"
+    },
+    {
+      "id": "accident-detection",
+      "title": "Real-time accident detection",
+      "text": "A computer vision system that detects traffic events in live video from city intersections.",
+      "href": "experience#road-safety",
+      "color": "#DAEAFB",
+      "metric": {
+        "value": "83% accuracy",
+        "label": "on Kazan intersections"
+      },
+      "illustration": "accident-detection"
+    }
+  ],
+  "stack": {
+    "groups": [
+      {
+        "name": "Languages and frameworks",
+        "items": [
+          "Python 3",
+          "FastAPI",
+          "Django",
+          "DRF",
+          "Pydantic",
+          "SQLAlchemy",
+          "Celery",
+          "TypeScript",
+          "React",
+          "React Native"
+        ]
+      },
+      {
+        "name": "Data and messaging",
+        "items": [
+          "PostgreSQL",
+          "ClickHouse",
+          "MySQL",
+          "Kafka",
+          "RabbitMQ",
+          "Redis",
+          "MinIO / S3"
+        ]
+      },
+      {
+        "name": "LLM and ML",
+        "items": [
+          "LangChain",
+          "Langfuse",
+          "RAG",
+          "Ollama",
+          "Qdrant",
+          "PyTorch",
+          "OpenCV",
+          "OpenRouter",
+          "Claude Code",
+          "Codex CLI",
+          "OpenSpec"
+        ]
+      },
+      {
+        "name": "Delivery and observability",
+        "items": [
+          "Docker",
+          "GitHub Actions",
+          "Kubernetes",
+          "ELK",
+          "pytest",
+          "GitLab CI/CD",
+          "Prometheus",
+          "OpenTelemetry",
+          "Grafana",
+          "Keycloak"
+        ]
+      }
+    ]
+  },
+  "tools": {
+    "title": "AI tools I work with",
+    "intro": "AI coding assistants and LLM tooling I use in everyday backend work.",
+    "items": [
+      {
+        "id": "claude-code",
+        "title": "Claude Code",
+        "text": "Everyday coding assistant on every recent project.",
+        "color": "#FDE4DC"
+      },
+      {
+        "id": "codex-cli",
+        "title": "Codex CLI",
+        "text": "Used alongside Claude Code.",
+        "color": "#E1E7FF"
+      },
+      {
+        "id": "openrouter",
+        "title": "OpenRouter",
+        "text": "LLMs inside systems to analyze and process data.",
+        "color": "#D6F2E8"
+      },
+      {
+        "id": "ollama",
+        "title": "Ollama",
+        "text": "Open models running locally for RAG systems.",
+        "color": "#E6DEF3"
+      },
+      {
+        "id": "spec-driven-development",
+        "title": "Spec-driven development",
+        "text": "Spec first with OpenSpec, AI agents build against it.",
+        "color": "#DAEAFB"
+      },
+      {
+        "id": "llms-in-production",
+        "title": "LLMs in production",
+        "text": "Domain classifier and RAG, traced with Langfuse.",
+        "color": "#FBF3C4"
+      }
+    ]
+  }
+}

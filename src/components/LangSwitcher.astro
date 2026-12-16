@@ -1,0 +1,41 @@
+---
+import { langs, langNames, switchLang, ui, type Lang } from '../lib/i18n';
+
+interface Props { lang: Lang; path: string }
+const { lang, path } = Astro.props;
+const t = ui(lang);
+---
+<details class="lang">
+  <summary aria-label={t.lang.label}>
+    {lang.toUpperCase()}
+    <svg width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" /></svg>
+  </summary>
+  <ul>
+    {langs.map((l) => (
+      <li>
+        <a href={switchLang(path, l)} hreflang={l} lang={l} aria-current={l === lang ? 'true' : undefined} class:list={{ current: l === lang }}>
+          <b>{l.toUpperCase()}</b>{langNames[l]}
+        </a>
+      </li>
+    ))}
+  </ul>
+</details>
+<style>
+  .lang { position: relative; }
+  summary {
+    list-style: none; display: flex; align-items: center; gap: 6px; cursor: pointer;
+    font-size: 17px; font-weight: 500; color: var(--ink); padding: 10px 0; border-bottom: 2px solid transparent;
+  }
+  summary::-webkit-details-marker { display: none; }
+  ul {
+    position: absolute; right: 0; top: calc(100% + 6px); z-index: 10; min-width: 160px; margin: 0; padding: 4px;
+    list-style: none; background: var(--white); border: 1px solid var(--border); border-radius: 12px;
+    box-shadow: 0 6px 20px rgba(18, 20, 26, 0.08);
+  }
+  a {
+    display: flex; gap: 12px; padding: 10px 12px; border-radius: 8px; font-size: 15px;
+    color: var(--ink); text-decoration: none;
+  }
+  a b { width: 24px; }
+  a:hover, a.current { background: var(--chip); color: var(--ink); }
+</style>

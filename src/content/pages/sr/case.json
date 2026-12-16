@@ -1,0 +1,24 @@
+{
+  "back": "Nazad na iskustvo",
+  "title": "Jedinstveni generator izveštaja: sa 15\u2060–\u206016 minuta na 1–3 sekunde",
+  "intro": "Jedan API zamenio je skup sporih, čvrsto kodiranih izveštaja za reklamnu analitiku u kompaniji Adwile.",
+  "meta": "Python backend programer · 2025 · Python, FastAPI, ClickHouse, MySQL",
+  "stats": [
+    { "value": "1–3 s", "label": "Vreme generisanja izveštaja, umesto 15–16 minuta" },
+    { "value": "5–7 s", "label": "p95 vreme odziva na ClickHouse-u, umesto 50+ sekundi" },
+    { "value": "30 dana", "label": "Analitički prozor dostupan korisnicima, umesto 7" }
+  ],
+  "does": {
+    "title": "Šta radi",
+    "text": "Korisnici sastavljaju izveštaj od konfigurabilnih metrika, filtera i grupisanja, umesto da čekaju da im se napravi fiksni izveštaj.",
+    "features": [
+      "Konfigurabilne metrike",
+      "Filteri i grupisanja",
+      "Poređenje perioda",
+      "Ugnežđeni izveštaji",
+      "Šabloni za ponovnu upotrebu",
+      "Konverzija valuta",
+      "Izvoz u XLSX i CSV"
+    ]
+  }
+}

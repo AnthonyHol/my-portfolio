@@ -1,0 +1,46 @@
+---
+import { getEntry } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import Chips from '../../components/Chips.astro';
+import { langs, ui, type Lang } from '../../lib/i18n';
+
+export function getStaticPaths() {
+  return langs.map((lang) => ({ params: { lang } }));
+}
+const lang = Astro.params.lang as Lang;
+const entry = await getEntry('experience', `${lang}/experience`);
+if (!entry) throw new Error(`Missing experience content for "${lang}"`);
+const { title, description, entries } = entry.data;
+---
+<Base title={`${title} — ${ui(lang).site.name}`} description={description} lang={lang} path="/experience/">
+  <main class="wrap">
+    <section class="head">
+      <h1>{title}</h1>
+    </section>
+    {entries.map((e) => (
+      <article id={e.id}>
+        <div class="when">{e.period}</div>
+        <div class="body">
+          <h2>{e.company}</h2>
+          <div class="role">{e.role}</div>
+          {e.summary && <p class="summary">{e.summary}</p>}
+          <ul class="bullets">{e.bullets.map((b) => <li>{b}</li>)}</ul>
+          <Chips items={e.tech} />
+        </div>
+      </article>
+    ))}
+  </main>
+</Base>
+<style>
+  .head { padding: 56px 0 24px; }
+  h1 { font-size: 50px; line-height: 1.08; letter-spacing: -0.025em; margin: 0; }
+  article { display: flex; flex-wrap: wrap; gap: 16px 48px; padding: 40px 0; border-top: 1px solid #d9dce5; scroll-margin-top: 16px; }
+  .when { flex: 0 0 220px; font-weight: 700; font-size: 22px; letter-spacing: -0.01em; }
+  .body { flex: 1 1 520px; min-width: 0; }
+  h2 { font-size: 32px; margin: 0 0 4px; }
+  .role { color: var(--muted); font-size: 16px; }
+  .summary { margin: 16px 0; color: var(--muted); }
+  .bullets { margin: 16px 0 20px; padding-left: 20px; }
+  .bullets li { margin-bottom: 12px; }
+  @media (max-width: 640px) { h1 { font-size: 38px; } }
+</style>

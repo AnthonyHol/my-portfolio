@@ -1,0 +1,13 @@
+---
+import Base from '../layouts/Base.astro';
+import { ui } from '../lib/i18n';
+import { withBase } from '../lib/url';
+
+const t = ui('en');
+---
+<Base title={t.notFound.title} description="This page does not exist." lang="en" path="/404/" noindex>
+  <main class="wrap" style="padding-top:96px;padding-bottom:96px">
+    <h1>{t.notFound.title}</h1>
+    <p><a href={withBase('/en/')}>{t.notFound.home}</a></p>
+  </main>
+</Base>
