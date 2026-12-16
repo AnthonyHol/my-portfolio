@@ -1,6 +1,7 @@
 ---
 import '../styles/global.css';
 import { langs, switchLang } from '../lib/i18n';
+import { withBase } from '../lib/url';
 import Header from '../components/Header.astro';
 import Contact from '../components/Contact.astro';
 import Footer from '../components/Footer.astro';
@@ -24,6 +25,9 @@ const ogLocale = lang === 'sr' ? 'sr_RS' : 'en_US';
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{title}</title>
+    <link rel="icon" href={withBase('/favicon.svg')} type="image/svg+xml" />
+    <link rel="icon" href={withBase('/favicon-32.png')} type="image/png" sizes="32x32" />
+    <link rel="apple-touch-icon" href={withBase('/apple-touch-icon.png')} />
     <meta name="description" content={description} />
     {noindex ? (
       <meta name="robots" content="noindex" />
