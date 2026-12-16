@@ -5,8 +5,7 @@
     "paragraphs": [
       "I have 3+ years of experience building and optimizing API-driven systems, analytics services and data integration platforms.",
       "My core stack is Python, FastAPI, Django, PostgreSQL, ClickHouse and Kafka. I work across backend architecture, REST API design, asynchronous processing, database performance, automated testing, CI/CD and observability.",
-      "I'm most effective where performance, reliability and clear system design matter. I like turning complex workflows into maintainable backend services, finding and removing bottlenecks, and owning a solution from architecture and implementation through deployment and observability.",
-      "I'm interested in Python Backend Developer and Backend Engineer roles with high-performance APIs, distributed systems, data-intensive applications and practical AI integrations."
+      "I'm interested in Python Backend Developer and Backend Engineer roles."
     ],
     "portraitAlt": "Portrait of Anton Kholkin"
   },
@@ -54,35 +53,5 @@
       }
     ]
   },
-  "employers": {
-    "title": "Where I've worked",
-    "items": [
-      {
-        "name": "Youtarget",
-        "note": "contractor, via sole proprietorship in Serbia",
-        "period": "Jan 2026 – now"
-      },
-      {
-        "name": "KAN AVTO Group",
-        "note": "freelance project",
-        "period": "Oct 2025 – Jan 2026"
-      },
-      {
-        "name": "Adwile",
-        "period": "Mar 2025 – Nov 2025"
-      },
-      {
-        "name": "KAN AVTO Group",
-        "period": "Nov 2023 – Apr 2025"
-      },
-      {
-        "name": "Road Safety Research Center",
-        "period": "Feb 2023 – Mar 2025"
-      },
-      {
-        "name": "Stackers / Flatstack",
-        "period": "May – Aug 2023"
-      }
-    ]
-  }
+  "experienceLink": "View my experience"
 }

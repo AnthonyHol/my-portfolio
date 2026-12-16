@@ -10,13 +10,12 @@ export function getStaticPaths() {
 const lang = Astro.params.lang as Lang;
 const entry = await getEntry('experience', `${lang}/experience`);
 if (!entry) throw new Error(`Missing experience content for "${lang}"`);
-const { title, intro, entries } = entry.data;
+const { title, description, entries } = entry.data;
 ---
-<Base title={`${title} — ${ui(lang).site.name}`} description={intro} lang={lang} path="/experience/">
+<Base title={`${title} — ${ui(lang).site.name}`} description={description} lang={lang} path="/experience/">
   <main class="wrap">
     <section class="head">
       <h1>{title}</h1>
-      <p>{intro}</p>
     </section>
     {entries.map((e) => (
       <article id={e.id}>
@@ -34,8 +33,7 @@ const { title, intro, entries } = entry.data;
 </Base>
 <style>
   .head { padding: 56px 0 24px; }
-  h1 { font-size: 50px; line-height: 1.08; letter-spacing: -0.025em; margin: 0 0 20px; }
-  .head p { font-size: 21px; max-width: 640px; margin: 0; }
+  h1 { font-size: 50px; line-height: 1.08; letter-spacing: -0.025em; margin: 0; }
   article { display: flex; flex-wrap: wrap; gap: 16px 48px; padding: 40px 0; border-top: 1px solid #d9dce5; scroll-margin-top: 16px; }
   .when { flex: 0 0 220px; font-weight: 700; font-size: 22px; letter-spacing: -0.01em; }
   .body { flex: 1 1 520px; min-width: 0; }

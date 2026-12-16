@@ -1,6 +1,6 @@
 {
   "back": "Nazad na iskustvo",
-  "title": "Jedinstveni generator izveštaja: sa 15–16 minuta na 1–3 sekunde",
+  "title": "Jedinstveni generator izveštaja: sa 15\u2060–\u206016 minuta na 1–3 sekunde",
   "intro": "Jedan API zamenio je skup sporih, čvrsto kodiranih izveštaja za reklamnu analitiku u kompaniji Adwile.",
   "meta": "Python backend programer · 2025 · Python, FastAPI, ClickHouse, MySQL",
   "stats": [
@@ -19,12 +19,6 @@
       "Šabloni za ponovnu upotrebu",
       "Konverzija valuta",
       "Izvoz u XLSX i CSV"
-    ]
-  },
-  "did": {
-    "title": "Šta sam radio",
-    "paragraphs": [
-      "Dizajnirao sam i napravio API. Da bi bio brz, optimizovao sam ClickHouse upite, što je omogućilo i da analitički prozor poraste sa 7 na 30 dana."
     ]
   }
 }

@@ -17,8 +17,9 @@ describe.each([
     expect(html).toMatch(/<img[^>]*portrait\.webp/);
   });
 
-  it('lists 6 employers, 3 education items and 1 certification', () => {
-    expect((html.match(/class="[^"]*\bemployer\b/g) ?? []).length).toBe(6);
+  it('links to experience instead of listing employers; shows 3 education items and 1 certification', () => {
+    expect(html).not.toMatch(/class="[^"]*\bemployer\b/);
+    expect(html).toMatch(new RegExp(`href="[^"]*/${lang}/experience/"[^>]*>\\s*(View my experience|Pogledaj moje iskustvo)`));
     expect((html.match(/class="[^"]*\bedu\b/g) ?? []).length).toBe(3);
     expect((html.match(/class="[^"]*\bcert\b/g) ?? []).length).toBe(1);
   });

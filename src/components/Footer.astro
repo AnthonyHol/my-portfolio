@@ -5,7 +5,7 @@ interface Props { lang: Lang }
 const { lang } = Astro.props;
 const year = new Date().getFullYear();
 ---
-<footer class="wrap">© <span data-year>{year}</span> {ui(lang).site.name}</footer>
+<footer class="wrap">© <span data-year>{year}</span> {ui(lang).site.name} PR Novi Sad</footer>
 <!-- The build-time year is the no-JS fallback; the browser keeps it current between deploys. -->
 <script is:inline>document.querySelector('[data-year]').textContent = new Date().getFullYear();</script>
 <style>

@@ -1,6 +1,6 @@
 {
   "back": "Back to experience",
-  "title": "Unified report builder: from 15–16 minutes to 1–3 seconds",
+  "title": "Unified report builder: from 15\u2060–\u206016 minutes to 1–3 seconds",
   "intro": "One API replaced a set of slow, hard-coded reports for advertising analytics at Adwile.",
   "meta": "Python Backend Developer · 2025 · Python, FastAPI, ClickHouse, MySQL",
   "stats": [
@@ -28,12 +28,6 @@
       "Reusable templates",
       "Currency conversion",
       "XLSX and CSV export"
-    ]
-  },
-  "did": {
-    "title": "What I did",
-    "paragraphs": [
-      "I designed and built the API. To make it fast I optimized ClickHouse queries, which also let the analytics window grow from 7 to 30 days."
     ]
   }
 }

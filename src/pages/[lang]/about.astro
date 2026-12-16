@@ -10,7 +10,7 @@ export function getStaticPaths() {
 const lang = Astro.params.lang as Lang;
 const entry = await getEntry('about', `${lang}/about`);
 if (!entry) throw new Error(`Missing about content for "${lang}"`);
-const { hero, results, education, certifications, employers } = entry.data;
+const { hero, results, education, certifications, experienceLink } = entry.data;
 ---
 <Base title={`${hero.title} — ${ui(lang).site.name}`} description={hero.paragraphs[0]} lang={lang} path="/about/">
   <main class="wrap">
@@ -43,17 +43,7 @@ const { hero, results, education, certifications, employers } = entry.data;
       </section>
     ))}
 
-    <section class="row" style="margin-top:80px">
-      <h2>{employers.title}</h2>
-      <ul class="list jobs">
-        {employers.items.map((e) => (
-          <li class="employer line">
-            <span><b>{e.name}</b>{e.note && <span class="note"> · {e.note}</span>}</span>
-            <span class="muted">{e.period}</span>
-          </li>
-        ))}
-      </ul>
-    </section>
+    <p class="more"><a href={withBase(`/${lang}/experience/`)}>{experienceLink} →</a></p>
   </main>
 </Base>
 <style>
@@ -74,7 +64,7 @@ const { hero, results, education, certifications, employers } = entry.data;
   .strong { font-weight: 700; }
   .muted { color: var(--muted); }
   .note { color: var(--muted); font-size: 16px; }
-  .jobs li { padding: 14px 0; }
-  .jobs li:last-child { border-bottom: 1px solid var(--border); }
+  .more { margin: 64px 0 0; font-weight: 500; }
+  .more a { display: inline-block; padding: 8px 0; }
   @media (max-width: 640px) { h1 { font-size: 36px; } .hero img { flex-basis: 100%; width: 100%; height: auto; aspect-ratio: 4 / 5; } }
 </style>

@@ -33,7 +33,7 @@
     {
       "id": "data-exchange",
       "title": "Platforma za razmenu podataka",
-      "text": "Prikuplja podatke, obrađuje ih i isporučuje partnerima, od razmene skoro u realnom vremenu do satne sinhronizacije.",
+      "text": "Isporučuje podatke o zalihama i prodaji iz salona automobila u sisteme distributera, od ažuriranja skoro u realnom vremenu do satne sinhronizacije.",
       "href": "experience#kan-avto-data-exchange",
       "color": "#E1E7FF",
       "metric": {
@@ -117,7 +117,11 @@
           "Ollama",
           "Qdrant",
           "PyTorch",
-          "OpenCV"
+          "OpenCV",
+          "OpenRouter",
+          "Claude Code",
+          "Codex CLI",
+          "OpenSpec"
         ]
       },
       {
@@ -137,46 +141,8 @@
       }
     ]
   },
-  "tools": {
-    "title": "AI alati sa kojima radim",
-    "intro": "AI asistenti za kodiranje i LLM alati koje koristim u svakodnevnom backend radu.",
-    "items": [
-      {
-        "id": "claude-code",
-        "title": "Claude Code",
-        "text": "Svakodnevni asistent za kodiranje na svim nedavnim projektima.",
-        "color": "#FDE4DC"
-      },
-      {
-        "id": "codex-cli",
-        "title": "Codex CLI",
-        "text": "Koristim ga uz Claude Code.",
-        "color": "#E1E7FF"
-      },
-      {
-        "id": "openrouter",
-        "title": "OpenRouter",
-        "text": "LLM-ovi unutar sistema za analizu i obradu podataka.",
-        "color": "#D6F2E8"
-      },
-      {
-        "id": "ollama",
-        "title": "Ollama",
-        "text": "Otvoreni modeli koji lokalno pokreću RAG sisteme.",
-        "color": "#E6DEF3"
-      },
-      {
-        "id": "spec-driven-development",
-        "title": "Razvoj vođen specifikacijom",
-        "text": "Prvo specifikacija u OpenSpec-u, pa AI agenti grade prema njoj.",
-        "color": "#DAEAFB"
-      },
-      {
-        "id": "llms-in-production",
-        "title": "LLM-ovi u produkciji",
-        "text": "Klasifikator domena i RAG, praćeni kroz Langfuse.",
-        "color": "#FBF3C4"
-      }
-    ]
+  "ai": {
+    "title": "Razvoj uz AI",
+    "text": "Za Kan Family sam pre implementacije uz Claude Code i Codex CLI definisao zahteve u OpenSpec-u."
   }
 }

@@ -34,11 +34,7 @@ const home = defineCollection({
       )
       .length(6),
     stack: z.object({ groups: z.array(z.object({ name: z.string(), items: z.array(z.string()).min(1) })).length(4) }),
-    tools: z.object({
-      title: z.string(),
-      intro: z.string(),
-      items: z.array(z.object({ id: z.string(), title: z.string(), text: z.string(), color: z.string() })).length(6),
-    }),
+    ai: z.object({ title: z.string(), text: z.string() }),
   }),
 });
 
@@ -46,7 +42,8 @@ const experience = defineCollection({
   loader: pages('experience'),
   schema: z.object({
     title: z.string(),
-    intro: z.string(),
+    /** Meta description only; not shown on the page. */
+    description: z.string(),
     entries: z
       .array(
         z.object({
@@ -73,7 +70,7 @@ const caseStudy = defineCollection({
     meta: z.string(),
     stats: z.array(metric.extend({ value: z.string() })).length(3),
     does: z.object({ title: z.string(), text: z.string(), features: z.array(z.string()).min(1) }),
-    did: z.object({ title: z.string(), paragraphs: z.array(z.string()).min(1) }),
+    did: z.object({ title: z.string(), paragraphs: z.array(z.string()).min(1) }).optional(),
   }),
 });
 
@@ -91,10 +88,7 @@ const about = defineCollection({
     results: z.object({ title: z.string(), items: z.array(z.string()).min(1) }),
     education: z.object({ title: z.string(), items: z.array(credential).min(1) }),
     certifications: z.object({ title: z.string(), items: z.array(credential).min(1) }),
-    employers: z.object({
-      title: z.string(),
-      items: z.array(z.object({ name: z.string(), note: z.string().optional(), period: z.string() })).min(1),
-    }),
+    experienceLink: z.string(),
   }),
 });
 

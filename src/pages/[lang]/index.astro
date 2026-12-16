@@ -3,7 +3,6 @@ import { getEntry } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import ProjectCard from '../../components/ProjectCard.astro';
 import Chips from '../../components/Chips.astro';
-import ToolCard from '../../components/ToolCard.astro';
 import { langs, ui, type Lang } from '../../lib/i18n';
 import { withBase } from '../../lib/url';
 
@@ -14,7 +13,7 @@ const lang = Astro.params.lang as Lang;
 const t = ui(lang);
 const entry = await getEntry('home', `${lang}/home`);
 if (!entry) throw new Error(`Missing home content for "${lang}"`);
-const { hero, work, stack, tools } = entry.data;
+const { hero, work, stack, ai } = entry.data;
 const cardHref = (key: string) => {
   const [page, fragment] = key.split('#');
   return withBase(`/${lang}/${page}/`) + (fragment ? `#${fragment}` : '');
@@ -61,12 +60,9 @@ const cardLabel = (key: string) => (key.startsWith('case/') ? t.card.readCase : 
       </div>
     </section>
 
-    <section class="block" aria-labelledby="tools-title">
-      <h2 id="tools-title">{tools.title}</h2>
-      <p class="tools-intro">{tools.intro}</p>
-      <div class="tools">
-        {tools.items.map((i) => <ToolCard {...i} />)}
-      </div>
+    <section class="block" aria-labelledby="ai-title">
+      <h2 id="ai-title">{ai.title}</h2>
+      <p class="ai-text">{ai.text}</p>
     </section>
   </main>
 </Base>
@@ -83,7 +79,6 @@ const cardLabel = (key: string) => (key.startsWith('case/') ? t.card.readCase : 
   .groups { display: flex; flex-wrap: wrap; gap: 32px 48px; }
   .stack-group { flex: 1 1 220px; }
   .gname { font-weight: 500; margin-bottom: 12px; }
-  .tools-intro { font-size: 19px; max-width: 640px; margin: -12px 0 28px; color: var(--muted); }
-  .tools { display: flex; flex-wrap: wrap; gap: 24px; }
+  .ai-text { font-size: 19px; max-width: 640px; margin: -8px 0 0; }
   @media (max-width: 640px) { h1 { font-size: 40px; } }
 </style>

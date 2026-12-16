@@ -38,12 +38,12 @@ const c = entry.data;
       </div>
     </section>
 
-    <section class="row" style="margin-top:64px">
+    {c.did && (<section class="row" style="margin-top:64px">
       <h2>{c.did.title}</h2>
       <div class="col">
         {c.did.paragraphs.map((p) => <p>{p}</p>)}
       </div>
-    </section>
+    </section>)}
   </main>
 </Base>
 <style>

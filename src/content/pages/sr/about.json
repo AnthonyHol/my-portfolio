@@ -5,8 +5,7 @@
     "paragraphs": [
       "Imam 3+ godine iskustva u izgradnji i optimizaciji sistema zasnovanih na API-jima, analitičkih servisa i platformi za integraciju podataka.",
       "Moj glavni stek čine Python, FastAPI, Django, PostgreSQL, ClickHouse i Kafka. Radim na backend arhitekturi, dizajnu REST API-ja, asinhronoj obradi, performansama baza podataka, automatizovanom testiranju, CI/CD-u i observability-ju.",
-      "Najefikasniji sam tamo gde su važni performanse, pouzdanost i jasan dizajn sistema. Volim da složene tokove rada pretvaram u održive backend servise, da pronalazim i uklanjam uska grla i da vodim rešenje od arhitekture i implementacije do deploy-a i observability-ja.",
-      "Zanimaju me pozicije Python Backend Developer i Backend Engineer u kojima se radi sa visokoperformansnim API-jima, distribuiranim sistemima, aplikacijama intenzivnim po podacima i praktičnim AI integracijama."
+      "Zanimaju me pozicije Python Backend Developer i Backend Engineer."
     ],
     "portraitAlt": "Portret Antona Holkina"
   },
@@ -34,15 +33,5 @@
       { "title": "Diploma o stručnoj prekvalifikaciji iz oblasti informacionih sistema i tehnologija", "period": "Sep 2022 – Avg 2023", "org": "Kazanski nacionalni istraživački tehnički univerzitet A. N. Tupoljev – KAI", "note": "ID kvalifikacije 162410072897" }
     ]
   },
-  "employers": {
-    "title": "Gde sam radio",
-    "items": [
-      { "name": "Youtarget", "note": "saradnik po ugovoru, preko preduzetnika u Srbiji", "period": "Jan 2026 – danas" },
-      { "name": "KAN AVTO Group", "note": "freelance projekat", "period": "Okt 2025 – Jan 2026" },
-      { "name": "Adwile", "period": "Mar 2025 – Nov 2025" },
-      { "name": "KAN AVTO Group", "period": "Nov 2023 – Apr 2025" },
-      { "name": "Road Safety Research Center", "period": "Feb 2023 – Mar 2025" },
-      { "name": "Stackers / Flatstack", "period": "Maj – Avg 2023" }
-    ]
-  }
+  "experienceLink": "Pogledaj moje iskustvo"
 }
