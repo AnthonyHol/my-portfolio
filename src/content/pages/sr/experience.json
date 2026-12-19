@@ -11,7 +11,7 @@
       "bullets": [
         "Uklonjeni N+1 upiti i ispravljene HTTP 524 greške na 75.000+ zapisa. Kašnjenje je 6–7 puta manje, a broj grešaka niži za 7%.",
         "Napravljen LLM servis koji proverava bezbednost domena i razvrstava ih u 40+ kategorija pomoću GPT promptova obogaćenih rezultatima pretrage, uz Langfuse observability. Klasifikovao je 1.000+ domena sa 85% tačnosti i nedeljno obrađuje 400 prioritetnih domena.",
-        "Napravljen backend za self-service portal za izdavače: podešavanja oglasa, analitika performansi i obračunska dokumenta bez account menadžera.",
+        "Napravljen backend za self-service portal za izdavače: podešavanja oglasa, analitika performansi i dokumenti za naplatu bez account menadžera.",
         "Napravljen MCP interfejs sa OAuth podrškom za radne tokove oglašivača i izdavača. U prvom mesecu ga je usvojilo 56% korisnika, a MCP sada čini preko 40% svih API poziva.",
         "Napravljen interni servis za transakcione mejlove za više od pet korisničkih portala. Automatizovano je podešavanje i verifikacija domena pošiljaoca u Amazon SES kreiranjem DNS zapisa u Cloudflare-u. Slanje mejlova je prebačeno sa Resend-a na Amazon SES, čime su direktni troškovi slanja smanjeni za procenjenih 95%.",
         "Uočene su i brzo otklonjene bezbednosne ranjivosti tokom profilisanja backend servisa, čime je smanjen rizik od neovlašćenog pristupa osetljivim podacima."
@@ -35,7 +35,7 @@
       "period": "Okt 2025 – Jan 2026",
       "company": "KAN AVTO Group",
       "role": "Full-Stack programer, freelance projekat",
-      "summary": "KAN AVTO Group je jedan od najvećih regionalnih trgovaca automobilima u Rusiji.",
+      "summary": "KAN AVTO Group upravlja mrežom auto-salona.",
       "bullets": [
         "Napravljena i isporučena Kan Family, interna iOS i Android aplikacija koju koristi 2.500 zaposlenih za čitanje vesti kompanije, pristup pogodnostima i dokumentima i podnošenje zahteva. Mobilna aplikacija i njen veb admin portal vođeni su od prikupljanja zahteva do izdanja.",
         "HR i računovodstvo su u šest meseci nakon lansiranja primili 31% manje upita nego u šest meseci pre njega.",
@@ -96,8 +96,8 @@
       "role": "Python backend programer, skraćeno radno vreme, Apr 2025",
       "summary": "Jedan od najvećih regionalnih auto-trgovaca u Rusiji, među 10 najvećih dilerskih grupa, sa oko milion prodatih vozila u 20 godina.",
       "bullets": [
-        "Vođen tim od tri backend programera i napravljena FastAPI platforma za razmenu podataka dilerskih centara sa sistemima distributera. Podržavala je i ažuriranja skoro u realnom vremenu (oko 1 sekunde) i zakazane sinhronizacije, uz oko 20.000 zahteva na sat.",
-        "Napravljeni asinhroni servisi za izvoz i zakazivanje podataka o prodaji vozila, zalihama, servisnim nalozima i rasporedima zaposlenih. Platforma je skalirana na 98 konfigurisanih izvoznih poslova u 42 dilerska centra, a napravljena je i React operativna konzola za upravljanje rasporedima, praćenje izvršavanja i otklanjanje grešaka.",
+        "Vođen tim od tri backend programera i napravljena FastAPI platforma za razmenu podataka auto-salona sa sistemima distributera. Podržavala je i ažuriranja skoro u realnom vremenu (oko 1 sekunde) i zakazane sinhronizacije, uz oko 20.000 zahteva na sat.",
+        "Napravljeni asinhroni servisi za izvoz i zakazivanje podataka o prodaji vozila, zalihama, servisnim nalozima i rasporedima zaposlenih. Platforma je skalirana na 98 konfigurisanih izvoznih poslova u 42 auto-salona, a napravljena je i React operativna konzola za upravljanje rasporedima, praćenje izvršavanja i otklanjanje grešaka.",
         "Napravljen Django REST Framework API na PostgreSQL-u i Kafki koji objedinjuje podatke iz legacy sistema, čime je prosečno vreme dobijanja podataka smanjeno na desetinu prethodne vrednosti.",
         "Vreme deploy-a smanjeno je sa oko 30 minuta na 1 minut pomoću GitLab CI/CD-a. Dodati su centralizovano logovanje pomoću ELK-a i distribuirani tracing pomoću OpenTelemetry-ja."
       ],
@@ -151,7 +151,7 @@
       "summary": "",
       "bullets": [
         "Napravljen FastAPI backend za platformu za procenu zaposlenih: model podataka i REST API na PostgreSQL-u i SQLAlchemy-ju.",
-        "Dodati pozivi sa tokenima u Redis-u i prijava lozinkom ili preko OAuth 2.0.",
+        "Dodate su pozivnice sa tokenima u Redis-u i prijava lozinkom ili preko OAuth 2.0.",
         "Integrisano MinIO skladište preko aioboto3 i napisani integracioni testovi za API."
       ],
       "tech": [

@@ -33,12 +33,12 @@
     {
       "id": "data-exchange",
       "title": "Platforma za razmenu podataka",
-      "text": "Isporučuje podatke o zalihama, prodaji, servisnim nalozima i rasporedima zaposlenih iz salona automobila u sisteme distributera, od ažuriranja skoro u realnom vremenu do zakazane sinhronizacije.",
+      "text": "Isporučuje podatke o zalihama, prodaji, servisnim nalozima i rasporedima zaposlenih iz auto-salona u sisteme distributera, od ažuriranja skoro u realnom vremenu do zakazane sinhronizacije.",
       "href": "experience#kan-avto-data-exchange",
       "color": "#E1E7FF",
       "metric": {
         "value": "98 izvoznih poslova",
-        "label": "u 42 dilerska centra"
+        "label": "u 42 auto-salona"
       },
       "illustration": "data-exchange"
     },
