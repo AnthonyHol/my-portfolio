@@ -12,7 +12,7 @@
         "Removed N+1 queries and fixed HTTP 524 errors on 75,000+ records. Latency is 6–7x lower and failures are down 7%.",
         "Built an LLM service that checks domain safety and classifies domains into 40+ categories with GPT prompts enriched by search results, with Langfuse observability. It classified 1,000+ domains at 85% accuracy and processes 400 priority domains weekly.",
         "Built the backend for a self-service publisher portal: ad settings, performance analytics and billing documents without an account manager.",
-        "Launched MCP as a new client interface to the platform. 56% of users adopted it in the first month, and MCP now accounts for over 40% of all API calls.",
+        "Built an OAuth-enabled MCP interface for advertiser and publisher workflows. 56% of users adopted it in the first month, and MCP now accounts for over 40% of all API calls.",
         "Built an internal transactional email service for more than five user portals. Automated sender domain setup and verification in Amazon SES by provisioning DNS records in Cloudflare. Migrated email delivery from Resend to Amazon SES, reducing direct sending costs by an estimated 95%.",
         "Identified and promptly remediated security vulnerabilities while profiling backend services, reducing the risk of unauthorized access to sensitive data."
       ],
@@ -21,9 +21,12 @@
         "Django",
         "FastAPI",
         "MySQL",
+        "Celery",
         "LangChain",
         "Langfuse",
-        "Celery",
+        "MCP",
+        "Amazon SES",
+        "Cloudflare DNS",
         "Claude Code"
       ]
     },
@@ -32,30 +35,30 @@
       "period": "Oct 2025 – Jan 2026",
       "company": "KAN AVTO Group",
       "role": "Full-Stack Developer, freelance project",
-      "summary": "Kan Family is an internal app used by 2,500 employees to access company news, benefits, and documents and submit requests.",
+      "summary": "KAN AVTO Group is one of Russia’s largest regional automotive retailers.",
       "bullets": [
+        "Built and shipped Kan Family, an internal iOS and Android app used by 2,500 employees to read company news, access benefits and documents, and submit requests. Took the mobile app and its web admin portal from requirements gathering through release.",
         "HR and Accounting received 31% fewer inquiries in the six months after launch than in the six months before.",
-        "Led development from requirements and UX prototypes through delivery of the iOS and Android app and its web admin portal.",
-        "Consolidated 10 microservices into a single FastAPI backend, reducing average API latency by 20% while preserving existing API contracts.",
-        "Developed the whole project with spec-driven development (SDD, OpenSpec), using Claude Code and Codex CLI as AI coding assistants."
+        "Automated service deployments to development and production using Helm and GitLab CI/CD.",
+        "Used OpenSpec to turn requirements into implementation specs and acceptance criteria, then worked with Claude Code and Codex CLI to implement and test changes against those specs."
       ],
       "tech": [
         "React Native",
         "Expo",
         "React",
         "TypeScript",
+        "Python",
         "FastAPI",
         "PostgreSQL",
-        "Kafka",
         "Keycloak",
-        "MinIO",
-        "Firebase",
-        "OpenTelemetry",
-        "Grafana",
-        "Docker",
+        "Kafka",
+        "Silo / S3",
+        "Kubernetes",
+        "Helm",
+        "GitLab CI/CD",
+        "OpenSpec",
         "Claude Code",
-        "Codex CLI",
-        "SDD"
+        "Codex CLI"
       ]
     },
     {
@@ -65,18 +68,24 @@
       "role": "Python Backend Developer, full-time",
       "summary": "Product-focused AdTech company operating one of the largest web traffic exchange platforms in Russia. Its products reach 90 million users per month, and its advertising network ranks in the top three in Russia.",
       "bullets": [
-        "Designed and built the API for a unified report builder with configurable metrics, filters and groupings, period-over-period comparisons, nested reports, templates, currency conversion and XLSX/CSV export. Report time dropped from 15–16 minutes to 1–3 seconds.",
-        "Optimized ClickHouse queries: the analytics window grew from 7 to 30 days, and p95 response time fell from 50+ seconds to 5–7 seconds.",
-        "Modernized services with OpenTelemetry and Grafana, Django 5.2+ and Pydantic 2.11, uv, Ruff in place of Black, Flake8 and isort, and a service layer for Celery logic."
+        "Built a unified report builder API with configurable metrics, filters, and groupings, plus period comparisons, nested reports, saved templates, currency conversion, and Excel/CSV exports. Cut report generation time from 15–16 minutes to 1–3 seconds.",
+        "Optimized ClickHouse queries, extending the analytics window from 7 to 30 days while reducing p95 query latency from over 50 seconds to 5–7 seconds.",
+        "Migrated the backend to Python 3.12, Django 5.2, and Pydantic v2 in stages, using contract tests to check API compatibility. Adopted uv for dependency management and replaced Black, Flake8, and isort with Ruff.",
+        "Instrumented backend requests with OpenTelemetry and used Grafana to investigate slow requests. Moved business logic out of Celery tasks into reusable services."
       ],
       "tech": [
         "Python",
         "Django",
+        "Pydantic",
         "ClickHouse",
         "MySQL",
         "Celery",
+        "Redis",
         "OpenTelemetry",
         "Grafana",
+        "pytest",
+        "uv",
+        "Ruff",
         "Claude Code"
       ]
     },
@@ -87,11 +96,10 @@
       "role": "Python Backend Developer, part-time, Apr 2025",
       "summary": "One of Russia’s largest regional automotive retailers, in the top 10 dealer groups, with about 1 million vehicles sold over 20 years.",
       "bullets": [
-        "Led a team of three backend developers and built a FastAPI data exchange platform with 100+ external API integrations, from near-real-time exchange at about 1 second to scheduled sync.",
-        "Built async export, scheduling and orchestration services that send data to 100+ external APIs, about 20,000 requests per hour, with controls for frequency, timing and filtering.",
-        "Cut deployment time from about 30 minutes to 1 minute with GitLab CI/CD, and added centralized logging (ELK) and distributed tracing (OpenTelemetry).",
-        "Built a Django REST Framework API on PostgreSQL and Kafka that aggregates data from a legacy system, cutting average retrieval time 10x.",
-        "With Claude Code and Codex, built a React operations interface to monitor exports, resolve errors and manage exports without developers or analysts."
+        "Led a team of three backend developers and built a FastAPI platform for exchanging dealership data with distributor systems. It supported both near-real-time updates (about 1 second) and scheduled syncs, handling around 20,000 requests per hour.",
+        "Built async export and scheduling services for vehicle sales, stock, service orders, and staff schedules. Scaled the platform to 98 configured export jobs across 42 dealerships and built a React operations console for managing schedules, monitoring runs, and troubleshooting failures.",
+        "Built a Django REST Framework API backed by PostgreSQL and Kafka to consolidate data from legacy systems, reducing average data retrieval time to one-tenth of the previous baseline.",
+        "Cut deployment time from about 30 minutes to 1 minute with GitLab CI/CD. Added centralized logging with ELK and distributed tracing with OpenTelemetry."
       ],
       "tech": [
         "Python",
@@ -100,7 +108,10 @@
         "PostgreSQL",
         "Kafka",
         "RabbitMQ",
-        "Keycloak",
+        "Redis",
+        "React",
+        "TypeScript",
+        "Docker",
         "GitLab CI/CD",
         "OpenTelemetry",
         "ELK"

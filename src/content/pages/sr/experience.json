@@ -12,7 +12,7 @@
         "Uklonjeni N+1 upiti i ispravljene HTTP 524 greške na 75.000+ zapisa. Kašnjenje je 6–7 puta manje, a broj grešaka niži za 7%.",
         "Napravljen LLM servis koji proverava bezbednost domena i razvrstava ih u 40+ kategorija pomoću GPT promptova obogaćenih rezultatima pretrage, uz Langfuse observability. Klasifikovao je 1.000+ domena sa 85% tačnosti i nedeljno obrađuje 400 prioritetnih domena.",
         "Napravljen backend za self-service portal za izdavače: podešavanja oglasa, analitika performansi i obračunska dokumenta bez account menadžera.",
-        "Pokrenut MCP kao potpuno nov klijentski interfejs platforme. U prvom mesecu ga je usvojilo 56% korisnika, a MCP sada čini preko 40% svih API poziva.",
+        "Napravljen MCP interfejs sa OAuth podrškom za radne tokove oglašivača i izdavača. U prvom mesecu ga je usvojilo 56% korisnika, a MCP sada čini preko 40% svih API poziva.",
         "Napravljen interni servis za transakcione mejlove za više od pet korisničkih portala. Automatizovano je podešavanje i verifikacija domena pošiljaoca u Amazon SES kreiranjem DNS zapisa u Cloudflare-u. Slanje mejlova je prebačeno sa Resend-a na Amazon SES, čime su direktni troškovi slanja smanjeni za procenjenih 95%.",
         "Uočene su i brzo otklonjene bezbednosne ranjivosti tokom profilisanja backend servisa, čime je smanjen rizik od neovlašćenog pristupa osetljivim podacima."
       ],
@@ -21,9 +21,12 @@
         "Django",
         "FastAPI",
         "MySQL",
+        "Celery",
         "LangChain",
         "Langfuse",
-        "Celery",
+        "MCP",
+        "Amazon SES",
+        "Cloudflare DNS",
         "Claude Code"
       ]
     },
@@ -32,30 +35,30 @@
       "period": "Okt 2025 – Jan 2026",
       "company": "KAN AVTO Group",
       "role": "Full-Stack programer, freelance projekat",
-      "summary": "Kan Family je interna aplikacija koju koristi 2.500 zaposlenih za vesti kompanije, pogodnosti i dokumente, kao i za podnošenje zahteva.",
+      "summary": "KAN AVTO Group je jedan od najvećih regionalnih trgovaca automobilima u Rusiji.",
       "bullets": [
+        "Napravljena i isporučena Kan Family, interna iOS i Android aplikacija koju koristi 2.500 zaposlenih za čitanje vesti kompanije, pristup pogodnostima i dokumentima i podnošenje zahteva. Mobilna aplikacija i njen veb admin portal vođeni su od prikupljanja zahteva do izdanja.",
         "HR i računovodstvo su u šest meseci nakon lansiranja primili 31% manje upita nego u šest meseci pre njega.",
-        "Vođen razvoj od zahteva i UX prototipova do isporuke iOS i Android aplikacije i njenog veb admin portala.",
-        "10 mikroservisa spojeno je u jedan FastAPI backend, čime je prosečno kašnjenje API-ja smanjeno za 20%, uz očuvanje postojećih API ugovora.",
-        "Ceo projekat razvijen je pristupom vođenim specifikacijom (SDD, OpenSpec), uz Claude Code i Codex CLI kao AI asistente za kodiranje."
+        "Automatizovano je puštanje servisa u razvojno i produkciono okruženje pomoću Helm-a i GitLab CI/CD-a.",
+        "OpenSpec je korišćen da se zahtevi pretvore u implementacione specifikacije i kriterijume prihvatanja, a zatim su uz Claude Code i Codex CLI izmene implementirane i testirane prema tim specifikacijama."
       ],
       "tech": [
         "React Native",
         "Expo",
         "React",
         "TypeScript",
+        "Python",
         "FastAPI",
         "PostgreSQL",
-        "Kafka",
         "Keycloak",
-        "MinIO",
-        "Firebase",
-        "OpenTelemetry",
-        "Grafana",
-        "Docker",
+        "Kafka",
+        "Silo / S3",
+        "Kubernetes",
+        "Helm",
+        "GitLab CI/CD",
+        "OpenSpec",
         "Claude Code",
-        "Codex CLI",
-        "SDD"
+        "Codex CLI"
       ]
     },
     {
@@ -65,18 +68,24 @@
       "role": "Python backend programer, puno radno vreme",
       "summary": "AdTech kompanija fokusirana na proizvod, koja upravlja jednom od najvećih platformi za razmenu veb saobraćaja u Rusiji. Njeni proizvodi dosežu 90 miliona korisnika mesečno, a reklamna mreža je među prva tri u Rusiji.",
       "bullets": [
-        "Dizajniran i napravljen API za jedinstveni generator izveštaja sa konfigurabilnim metrikama, filterima i grupisanjima, poređenjem perioda, ugnežđenim izveštajima, šablonima, konverzijom valuta i izvozom u XLSX/CSV. Vreme izveštaja palo je sa 15–16 minuta na 1–3 sekunde.",
-        "Optimizovani ClickHouse upiti: analitički prozor porastao je sa 7 na 30 dana, a p95 vreme odziva palo je sa 50+ sekundi na 5–7 sekundi.",
-        "Servisi su modernizovani uz OpenTelemetry i Grafana, Django 5.2+ i Pydantic 2.11, uv, Ruff umesto Black, Flake8 i isort, i servisni sloj za Celery logiku."
+        "Napravljen jedinstveni API za generator izveštaja sa konfigurabilnim metrikama, filterima i grupisanjima, kao i poređenjem perioda, ugnežđenim izveštajima, sačuvanim šablonima, konverzijom valuta i izvozom u Excel/CSV. Vreme generisanja izveštaja skraćeno je sa 15–16 minuta na 1–3 sekunde.",
+        "Optimizovani su ClickHouse upiti: analitički prozor produžen je sa 7 na 30 dana, a p95 kašnjenje upita smanjeno je sa više od 50 sekundi na 5–7 sekundi.",
+        "Backend je postepeno migriran na Python 3.12, Django 5.2 i Pydantic v2, uz ugovorne testove za proveru kompatibilnosti API-ja. Uveden je uv za upravljanje zavisnostima, a Black, Flake8 i isort zamenjeni su alatom Ruff.",
+        "Backend zahtevi su instrumentirani pomoću OpenTelemetry-ja, a Grafana je korišćena za istraživanje sporih zahteva. Poslovna logika izmeštena je iz Celery taskova u servise za višekratnu upotrebu."
       ],
       "tech": [
         "Python",
         "Django",
+        "Pydantic",
         "ClickHouse",
         "MySQL",
         "Celery",
+        "Redis",
         "OpenTelemetry",
         "Grafana",
+        "pytest",
+        "uv",
+        "Ruff",
         "Claude Code"
       ]
     },
@@ -87,11 +96,10 @@
       "role": "Python backend programer, skraćeno radno vreme, Apr 2025",
       "summary": "Jedan od najvećih regionalnih auto-trgovaca u Rusiji, među 10 najvećih dilerskih grupa, sa oko milion prodatih vozila u 20 godina.",
       "bullets": [
-        "Vođen tim od tri backend programera i napravljena FastAPI platforma za razmenu podataka sa 100+ spoljnih API integracija, od razmene skoro u realnom vremenu (oko 1 sekunde) do zakazane sinhronizacije.",
-        "Napravljeni asinhroni servisi za izvoz, zakazivanje i orkestraciju koji šalju podatke na 100+ spoljnih API-ja, oko 20.000 zahteva na sat, uz kontrolu učestalosti, vremena i filtriranja.",
-        "Vreme deploy-a smanjeno je sa oko 30 minuta na 1 minut pomoću GitLab CI/CD-a, a dodati su centralizovano logovanje (ELK) i distribuirani tracing (OpenTelemetry).",
-        "Napravljen Django REST Framework API na PostgreSQL-u i Kafki koji agregira podatke iz legacy sistema i skraćuje prosečno vreme dobijanja podataka 10 puta.",
-        "Uz Claude Code i Codex napravljen je React operativni interfejs za praćenje izvoza, rešavanje grešaka i upravljanje izvozima bez programera i analitičara."
+        "Vođen tim od tri backend programera i napravljena FastAPI platforma za razmenu podataka dilerskih centara sa sistemima distributera. Podržavala je i ažuriranja skoro u realnom vremenu (oko 1 sekunde) i zakazane sinhronizacije, uz oko 20.000 zahteva na sat.",
+        "Napravljeni asinhroni servisi za izvoz i zakazivanje podataka o prodaji vozila, zalihama, servisnim nalozima i rasporedima zaposlenih. Platforma je skalirana na 98 konfigurisanih izvoznih poslova u 42 dilerska centra, a napravljena je i React operativna konzola za upravljanje rasporedima, praćenje izvršavanja i otklanjanje grešaka.",
+        "Napravljen Django REST Framework API na PostgreSQL-u i Kafki koji objedinjuje podatke iz legacy sistema, čime je prosečno vreme dobijanja podataka smanjeno na desetinu prethodne vrednosti.",
+        "Vreme deploy-a smanjeno je sa oko 30 minuta na 1 minut pomoću GitLab CI/CD-a. Dodati su centralizovano logovanje pomoću ELK-a i distribuirani tracing pomoću OpenTelemetry-ja."
       ],
       "tech": [
         "Python",
@@ -100,7 +108,10 @@
         "PostgreSQL",
         "Kafka",
         "RabbitMQ",
-        "Keycloak",
+        "Redis",
+        "React",
+        "TypeScript",
+        "Docker",
         "GitLab CI/CD",
         "OpenTelemetry",
         "ELK"

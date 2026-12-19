@@ -1,7 +1,7 @@
 {
   "hero": {
     "title": "Python backend programer koji ubrzava spore sisteme.",
-    "intro": "Ja sam Anton Holkin. Pravim API-je, data pipeline-ove i LLM servise u kompaniji Youtarget, globalnoj self-serve reklamnoj mreži.",
+    "intro": "Ja sam Anton Holkin. Pravim API-je, data pipeline-ove, LLM servise i MCP interfejs u kompaniji Youtarget, globalnoj self-serve reklamnoj mreži.",
     "location": "Živim u Novom Sadu, Srbija.",
     "portraitAlt": "Portret Antona Holkina"
   },
@@ -33,12 +33,12 @@
     {
       "id": "data-exchange",
       "title": "Platforma za razmenu podataka",
-      "text": "Isporučuje podatke o zalihama i prodaji iz salona automobila u sisteme distributera, od ažuriranja skoro u realnom vremenu do zakazane sinhronizacije.",
+      "text": "Isporučuje podatke o zalihama, prodaji, servisnim nalozima i rasporedima zaposlenih iz salona automobila u sisteme distributera, od ažuriranja skoro u realnom vremenu do zakazane sinhronizacije.",
       "href": "experience#kan-avto-data-exchange",
       "color": "#E1E7FF",
       "metric": {
-        "value": "100+ API-ja",
-        "label": "spoljnih integracija"
+        "value": "98 izvoznih poslova",
+        "label": "u 42 dilerska centra"
       },
       "illustration": "data-exchange"
     },
@@ -113,6 +113,7 @@
         "items": [
           "LangChain",
           "Langfuse",
+          "MCP",
           "RAG",
           "Ollama",
           "Qdrant",
@@ -130,6 +131,7 @@
           "Docker",
           "GitHub Actions",
           "Kubernetes",
+          "Helm",
           "ELK",
           "pytest",
           "GitLab CI/CD",

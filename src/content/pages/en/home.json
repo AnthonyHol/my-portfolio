@@ -1,7 +1,7 @@
 {
   "hero": {
     "title": "Python backend developer who makes slow systems fast.",
-    "intro": "I'm Anton Kholkin. I build APIs, data pipelines and LLM services at Youtarget, a global self-serve ad network.",
+    "intro": "I'm Anton Kholkin. I build APIs, data pipelines, LLM services and an MCP interface at Youtarget, a global self-serve ad network.",
     "location": "Based in Novi Sad, Serbia.",
     "portraitAlt": "Portrait of Anton Kholkin"
   },
@@ -33,12 +33,12 @@
     {
       "id": "data-exchange",
       "title": "Data exchange platform",
-      "text": "Delivers inventory and sales data from dealerships to distributor systems, from near-real-time updates to scheduled syncs.",
+      "text": "Delivers stock, sales, service order and staff schedule data from dealerships to distributor systems, from near-real-time updates to scheduled syncs.",
       "href": "experience#kan-avto-data-exchange",
       "color": "#E1E7FF",
       "metric": {
-        "value": "100+ APIs",
-        "label": "external integrations"
+        "value": "98 export jobs",
+        "label": "across 42 dealerships"
       },
       "illustration": "data-exchange"
     },
@@ -113,6 +113,7 @@
         "items": [
           "LangChain",
           "Langfuse",
+          "MCP",
           "RAG",
           "Ollama",
           "Qdrant",
@@ -130,6 +131,7 @@
           "Docker",
           "GitHub Actions",
           "Kubernetes",
+          "Helm",
           "ELK",
           "pytest",
           "GitLab CI/CD",

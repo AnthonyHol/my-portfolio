@@ -36,7 +36,7 @@ describe.each(['en', 'sr'] as const)('home (%s)', (lang) => {
 
 describe('home metrics (en)', () => {
   const html = read('dist/en/index.html');
-  it.each(['15–16 min → 1–3 s', '50+ s → 5–7 s', '100+ APIs', '85% accuracy', '30 min → 1 min', '83% accuracy'])(
+  it.each(['15–16 min → 1–3 s', '50+ s → 5–7 s', '98 export jobs', '85% accuracy', '30 min → 1 min', '83% accuracy'])(
     'shows %s',
     (metric) => expect(html).toContain(metric),
   );
