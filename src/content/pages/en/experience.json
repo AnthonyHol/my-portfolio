@@ -12,6 +12,7 @@
         "Removed N+1 queries and fixed HTTP 524 errors on 75,000+ records. Latency is 6–7x lower and failures are down 7%.",
         "Built an LLM service that checks domain safety and classifies domains into 40+ categories with GPT prompts enriched by search results, with Langfuse observability. It classified 1,000+ domains at 85% accuracy and processes 400 priority domains weekly.",
         "Built the backend for a self-service publisher portal: ad settings, performance analytics and billing documents without an account manager.",
+        "Launched MCP as a new client interface to the platform. 56% of users adopted it in the first month, and MCP now accounts for over 40% of all API calls.",
         "Built an internal transactional email service for more than five user portals. Automated sender domain setup and verification in Amazon SES by provisioning DNS records in Cloudflare. Migrated email delivery from Resend to Amazon SES, reducing direct sending costs by an estimated 95%.",
         "Identified and promptly remediated security vulnerabilities while profiling backend services, reducing the risk of unauthorized access to sensitive data."
       ],
