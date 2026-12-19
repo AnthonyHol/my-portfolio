@@ -1,7 +1,8 @@
 import type { UiStrings } from './ui';
 
 export const en: UiStrings = {
-  nav: { label: 'Main', home: 'Home', experience: 'Experience', about: 'About', contact: 'Contact' },
+  nav: { label: 'Main', home: 'Home', experience: 'Experience', projects: 'Projects', about: 'About', contact: 'Contact' },
+  carousel: { prev: 'Previous screen', next: 'Next screen' },
   site: { name: 'Anton Kholkin' },
   lang: { label: 'Language' },
   card: { readCase: 'Read case study', seeExperience: 'See experience' },

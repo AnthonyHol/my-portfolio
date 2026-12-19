@@ -7,6 +7,9 @@ export type Lang = 'en' | 'sr';
 export const langs: Lang[] = ['en', 'sr'];
 export const langNames: Record<Lang, string> = { en: 'English', sr: 'Srpski' };
 
+/** Languages the Projects page exists in. Serbian is added in the Serbian step. */
+export const projectsLangs: Lang[] = ['en', 'sr'];
+
 const dictionaries: Record<Lang, UiStrings> = { en, sr };
 
 export function ui(lang: Lang): UiStrings {

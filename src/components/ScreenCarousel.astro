@@ -1,0 +1,84 @@
+---
+import { withBase } from '../lib/url';
+
+interface Props {
+  label: string;
+  prev: string;
+  next: string;
+  screens: { id: string; title: string; text: string; color: string; image: string; alt: string }[];
+}
+const { label, prev, next, screens } = Astro.props;
+const total = String(screens.length).padStart(2, '0');
+---
+<section class="carousel" aria-roledescription="carousel" aria-label={label}>
+  <div class="track" data-track tabindex="0">
+    {screens.map((s, i) => (
+      <article class="card" style={`background:${s.color}`}>
+        <div class="copy">
+          <div class="num">{String(i + 1).padStart(2, '0')} / {total}</div>
+          <h3>{s.title}</h3>
+          <p>{s.text}</p>
+        </div>
+        <div class="stage">
+          <div class="phone"><img src={withBase(s.image)} alt={s.alt} width="216" height="468" loading="lazy" decoding="async" /></div>
+        </div>
+      </article>
+    ))}
+  </div>
+  <button class="arrow left" type="button" data-arrow="prev" aria-label={prev} hidden>
+    <svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 3.5 5.5 9l5.5 5.5" /></svg>
+  </button>
+  <button class="arrow right" type="button" data-arrow="next" aria-label={next}>
+    <svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3.5 12.5 9 7 14.5" /></svg>
+  </button>
+</section>
+<script>
+  document.querySelectorAll<HTMLElement>('.carousel').forEach((root) => {
+    const track = root.querySelector<HTMLElement>('[data-track]')!;
+    const prev = root.querySelector<HTMLButtonElement>('[data-arrow="prev"]')!;
+    const next = root.querySelector<HTMLButtonElement>('[data-arrow="next"]')!;
+    const step = () => (track.children.length > 1 ? (track.children[1] as HTMLElement).offsetLeft - (track.children[0] as HTMLElement).offsetLeft : track.clientWidth);
+    const sync = () => {
+      prev.hidden = track.scrollLeft <= 2;
+      next.hidden = track.scrollLeft >= track.scrollWidth - track.clientWidth - 2;
+    };
+    const go = (dir: number) => {
+      const calm = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      track.scrollBy({ left: dir * step(), behavior: calm ? 'auto' : 'smooth' });
+    };
+    prev.addEventListener('click', () => go(-1));
+    next.addEventListener('click', () => go(1));
+    track.addEventListener('scroll', sync, { passive: true });
+    window.addEventListener('resize', sync);
+    sync();
+  });
+</script>
+<style>
+  .carousel { position: relative; }
+  .track {
+    display: flex; gap: 24px; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none;
+    padding: 0 max(var(--page-pad), calc((100% - var(--page-max)) / 2));
+    scroll-padding: 0 max(var(--page-pad), calc((100% - var(--page-max)) / 2));
+  }
+  .track::-webkit-scrollbar { display: none; }
+  .card { flex: 0 0 360px; height: 560px; box-sizing: border-box; scroll-snap-align: start; border-radius: 16px; overflow: hidden; display: flex; flex-direction: column; color: var(--ink); }
+  .copy { padding: 32px 32px 0; }
+  .num { font-size: 15px; font-weight: 500; color: var(--muted); margin-bottom: 8px; }
+  h3 { margin: 0 0 8px; font-size: 28px; line-height: 1.15; letter-spacing: -0.02em; }
+  p { margin: 0; font-size: 17px; line-height: 1.5; }
+  .stage { flex: 1 1 auto; min-height: 0; display: flex; justify-content: center; align-items: flex-end; margin-top: 24px; }
+  .phone { width: 232px; height: 380px; flex: 0 0 auto; box-sizing: border-box; border: 8px solid var(--ink); border-bottom: 0; border-radius: 24px 24px 0 0; background: var(--white); overflow: hidden; }
+  .phone img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: top; }
+  .arrow {
+    position: absolute; top: 50%; margin-top: -24px; z-index: 2; width: 48px; height: 48px; padding: 0; border: 0; border-radius: 999px;
+    background: var(--white); color: var(--ink); box-shadow: 0 4px 16px rgba(18, 20, 26, 0.18); cursor: pointer;
+    display: flex; align-items: center; justify-content: center;
+  }
+  .arrow[hidden] { display: none; }
+  .arrow:hover { color: var(--accent); }
+  .arrow.left { left: 16px; }
+  .arrow.right { right: 16px; }
+  .track:focus-visible { outline: 3px solid var(--accent); outline-offset: -3px; }
+  @media (hover: none) { .arrow { display: none; } }
+  @media (max-width: 640px) { .card { flex-basis: min(84vw, 360px); height: 596px; } }
+</style>

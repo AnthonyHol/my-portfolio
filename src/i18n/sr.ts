@@ -2,7 +2,8 @@ import type { UiStrings } from './ui';
 
 // DRAFT translation (Serbian, Latin script) — to be reviewed by the owner.
 export const sr: UiStrings = {
-  nav: { label: 'Glavni meni', home: 'Početna', experience: 'Iskustvo', about: 'O meni', contact: 'Kontakt' },
+  nav: { label: 'Glavni meni', home: 'Početna', experience: 'Iskustvo', projects: 'Projekti', about: 'O meni', contact: 'Kontakt' },
+  carousel: { prev: 'Prethodni ekran', next: 'Sledeći ekran' },
   site: { name: 'Anton Holkin' },
   lang: { label: 'Jezik' },
   card: { readCase: 'Pročitaj studiju slučaja', seeExperience: 'Pogledaj iskustvo' },

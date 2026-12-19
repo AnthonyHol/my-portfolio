@@ -1,8 +1,8 @@
 ---
 import { langs, langNames, switchLang, ui, type Lang } from '../lib/i18n';
 
-interface Props { lang: Lang; path: string }
-const { lang, path } = Astro.props;
+interface Props { lang: Lang; path: string; /** Languages this page exists in; others link to their home page. */ translated?: Lang[] }
+const { lang, path, translated = langs } = Astro.props;
 const t = ui(lang);
 ---
 <details class="lang">
@@ -13,7 +13,7 @@ const t = ui(lang);
   <ul>
     {langs.map((l) => (
       <li>
-        <a href={switchLang(path, l)} hreflang={l} lang={l} aria-current={l === lang ? 'true' : undefined} class:list={{ current: l === lang }}>
+        <a href={switchLang(translated.includes(l) ? path : '/', l)} hreflang={l} lang={l} aria-current={l === lang ? 'true' : undefined} class:list={{ current: l === lang }}>
           <b>{l.toUpperCase()}</b>{langNames[l]}
         </a>
       </li>

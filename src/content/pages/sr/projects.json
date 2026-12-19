@@ -1,0 +1,20 @@
+{
+  "title": "Moji projekti",
+  "description": "My Life, aplikacija za Android za praćenje ishrane, napravljena skoro u potpunosti uz Claude Code i Codex: dnevnik, katalog namirnica, jelovnici i prepoznavanje sa fotografije ambalaže.",
+  "intro": "Stvari koje pravim za sebe dok istražujem šta sve veštačka inteligencija može.",
+  "project": {
+    "year": "2026",
+    "platform": "Mobilna aplikacija, Android",
+    "name": "My Life",
+    "text": "Aplikacija za praćenje ishrane: dnevnik obroka, katalog namirnica, jelovnici sa receptima i nutritivne vrednosti pročitane direktno sa fotografije ambalaže. Napravljena skoro u potpunosti uz Claude Code i Codex.",
+    "stack": ["Expo", "React Native", "TypeScript", "NativeWind", "Zustand"],
+    "caption": "Snimci ekrana su iz prave aplikacije sa demo podacima. Interfejs aplikacije je na engleskom.",
+    "screens": [
+      { "id": "diary", "title": "Dnevnik ishrane", "text": "Sve što je pojedeno danas, sa kalorijama i makrosima na prvi pogled.", "color": "#FDE4DC", "image": "/images/projects/my-life/diary.webp", "alt": "My Life dnevnik: 1917 od 2100 kcal, napredak proteina, masti i ugljenih hidrata i obroci za danas" },
+      { "id": "catalog", "title": "Katalog namirnica", "text": "Vaše namirnice sa vrednostima na 100 g, proizvođačem i zemljom.", "color": "#E6DEF3", "image": "/images/projects/my-life/catalog.webp", "alt": "My Life katalog: lista namirnica i recepata sa pretragom, kalorijama, makrosima i Nutri-Score ocenama" },
+      { "id": "recognition", "title": "Čitanje ambalaže", "text": "Fotografišite ambalažu, vrednosti se popune same.", "color": "#E1E7FF", "image": "/images/projects/my-life/recognition.webp", "alt": "My Life panel „Recognized from package“ sa proteinima, mastima, ugljenim hidratima i drugim vrednostima pročitanim sa deklaracije" },
+      { "id": "menu", "title": "Jelovnik i recepti", "text": "Planirajte jela od svojih namirnica i vidite zbir po porciji.", "color": "#D6F2E8", "image": "/images/projects/my-life/menu.webp", "alt": "My Life nedeljni jelovnik: planiran doručak, ručak i večera za subotu, 1.202 od 2.100 kcal" },
+      { "id": "dishware", "title": "Posuđe i tara", "text": "Izmerite hranu na tanjiru, a tara se oduzima sama.", "color": "#FBF3C4", "image": "/images/projects/my-life/dishware.webp", "alt": "My Life lista posuđa: tanjiri, činije i šolje sa težinom u gramima kada su prazni" }
+    ]
+  }
+}

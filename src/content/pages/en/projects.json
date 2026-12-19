@@ -1,0 +1,20 @@
+{
+  "title": "My projects",
+  "description": "My Life, a food and nutrition tracker for Android, built almost entirely with Claude Code and Codex: diary, product catalog, menus and label recognition.",
+  "intro": "Things I build for myself while exploring what AI can do.",
+  "project": {
+    "year": "2026",
+    "platform": "Mobile app, Android",
+    "name": "My Life",
+    "text": "A food and nutrition tracker: a daily diary, a catalog of products, menus with recipes, and nutrition values read straight from a photo of the package. Built almost entirely with Claude Code and Codex.",
+    "stack": ["Expo", "React Native", "TypeScript", "NativeWind", "Zustand"],
+    "caption": "Screenshots are taken from the real app running with demo data.",
+    "screens": [
+      { "id": "diary", "title": "Daily diary", "text": "Everything eaten today, with calories and macros at a glance.", "color": "#FDE4DC", "image": "/images/projects/my-life/diary.webp", "alt": "My Life diary: calories 1917 of 2100 kcal, protein, fat and carbs progress, and meals for today" },
+      { "id": "catalog", "title": "Product catalog", "text": "Your own products with nutrition per 100 g, brand and country.", "color": "#E6DEF3", "image": "/images/projects/my-life/catalog.webp", "alt": "My Life catalog: a searchable list of products and recipes with calories, macros and Nutri-Score grades" },
+      { "id": "recognition", "title": "Label recognition", "text": "Photograph a package and the nutrition values fill themselves in.", "color": "#E1E7FF", "image": "/images/projects/my-life/recognition.webp", "alt": "My Life sheet titled Recognized from package, listing protein, fat, carbs and other values read from a label" },
+      { "id": "menu", "title": "Menu and recipes", "text": "Plan dishes from your products and see the totals per portion.", "color": "#D6F2E8", "image": "/images/projects/my-life/menu.webp", "alt": "My Life weekly menu: planned breakfast, lunch and dinner for Saturday with a calorie plan of 1,202 of 2,100 kcal" },
+      { "id": "dishware", "title": "Dishware and tare", "text": "Weigh food on a plate and the tare is subtracted for you.", "color": "#FBF3C4", "image": "/images/projects/my-life/dishware.webp", "alt": "My Life dishware list: plates, bowls and mugs with their empty weights in grams" }
+    ]
+  }
+}

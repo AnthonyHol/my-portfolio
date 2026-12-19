@@ -1,0 +1,53 @@
+---
+import { getEntry } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import Chips from '../../components/Chips.astro';
+import ScreenCarousel from '../../components/ScreenCarousel.astro';
+import { projectsLangs, ui, type Lang } from '../../lib/i18n';
+
+export function getStaticPaths() {
+  return projectsLangs.map((lang) => ({ params: { lang } }));
+}
+const lang = Astro.params.lang as Lang;
+const t = ui(lang);
+const entry = await getEntry('projects', `${lang}/projects`);
+if (!entry) throw new Error(`Missing projects content for "${lang}"`);
+const { title, description, intro, project } = entry.data;
+---
+<Base title={`${title} — ${t.site.name}`} description={description} lang={lang} path="/projects/" translated={projectsLangs}>
+  <main>
+    <section class="wrap head">
+      <h1>{title}</h1>
+      <p class="intro">{intro}</p>
+    </section>
+    <div class="wrap">
+      <div class="row">
+        <div class="when">
+          <div class="year">{project.year}</div>
+          <div class="platform">{project.platform}</div>
+        </div>
+        <div class="body">
+          <h2>{project.name}</h2>
+          <p class="text">{project.text}</p>
+          <Chips items={project.stack} />
+        </div>
+      </div>
+    </div>
+    <ScreenCarousel label={`${project.name}: screenshots`} prev={t.carousel.prev} next={t.carousel.next} screens={project.screens} />
+    <div class="wrap"><p class="caption">{project.caption}</p></div>
+  </main>
+</Base>
+<style>
+  .head { padding-top: 56px; padding-bottom: 24px; }
+  h1 { font-size: 50px; line-height: 1.08; letter-spacing: -0.025em; margin: 0 0 20px; }
+  .intro { font-size: 21px; max-width: 620px; margin: 0; color: var(--muted); }
+  .row { display: flex; flex-wrap: wrap; gap: 16px 48px; padding: 40px 0; border-top: 1px solid #d9dce5; margin-top: 16px; }
+  .when { flex: 0 0 220px; }
+  .year { font-weight: 700; font-size: 22px; letter-spacing: -0.01em; }
+  .platform { color: var(--muted); font-size: 15px; }
+  .body { flex: 1 1 520px; min-width: 0; }
+  h2 { font-size: 32px; margin: 0 0 8px; letter-spacing: -0.02em; }
+  .text { font-size: 19px; margin: 0 0 20px; max-width: 700px; }
+  .caption { color: var(--muted); font-size: 15px; margin: 24px 0 0; }
+  @media (max-width: 640px) { h1 { font-size: 40px; } }
+</style>

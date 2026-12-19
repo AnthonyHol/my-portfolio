@@ -1,5 +1,6 @@
 export interface UiStrings {
-  nav: { label: string; home: string; experience: string; about: string; contact: string };
+  nav: { label: string; home: string; experience: string; projects: string; about: string; contact: string };
+  carousel: { prev: string; next: string };
   site: { name: string };
   lang: { label: string };
   card: { readCase: string; seeExperience: string };

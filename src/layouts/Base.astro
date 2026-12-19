@@ -1,6 +1,6 @@
 ---
 import '../styles/global.css';
-import { langs, switchLang } from '../lib/i18n';
+import { langs, switchLang, type Lang } from '../lib/i18n';
 import { withBase } from '../lib/url';
 import Header from '../components/Header.astro';
 import Contact from '../components/Contact.astro';
@@ -14,8 +14,10 @@ interface Props {
   path: string;
   /** Utility pages (404): no canonical, no language alternates, ask crawlers to skip. */
   noindex?: boolean;
+  /** Languages this page exists in (default: all). The others get no hreflang and the switcher sends them home. */
+  translated?: Lang[];
 }
-const { title, description, lang, path, noindex = false } = Astro.props;
+const { title, description, lang, path, noindex = false, translated = langs } = Astro.props;
 const canonical = new URL(switchLang(path, lang), Astro.site).href;
 const ogLocale = lang === 'sr' ? 'sr_RS' : 'en_US';
 ---
@@ -34,7 +36,7 @@ const ogLocale = lang === 'sr' ? 'sr_RS' : 'en_US';
     ) : (
       <>
         <link rel="canonical" href={canonical} />
-        {langs.map((l) => <link rel="alternate" hreflang={l} href={new URL(switchLang(path, l), Astro.site).href} />)}
+        {translated.map((l) => <link rel="alternate" hreflang={l} href={new URL(switchLang(path, l), Astro.site).href} />)}
         <meta property="og:url" content={canonical} />
       </>
     )}
@@ -47,7 +49,7 @@ const ogLocale = lang === 'sr' ? 'sr_RS' : 'en_US';
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" />
   </head>
   <body>
-    <Header lang={lang} path={noindex ? '/' : path} />
+    <Header lang={lang} path={noindex ? '/' : path} translated={translated} />
     <slot />
     <Contact lang={lang} />
     <Footer lang={lang} />

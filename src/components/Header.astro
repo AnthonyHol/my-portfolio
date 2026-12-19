@@ -1,14 +1,15 @@
 ---
-import { ui, type Lang } from '../lib/i18n';
+import { projectsLangs, ui, type Lang } from '../lib/i18n';
 import { withBase } from '../lib/url';
 import LangSwitcher from './LangSwitcher.astro';
 
-interface Props { lang: Lang; path: string }
-const { lang, path } = Astro.props;
+interface Props { lang: Lang; path: string; translated?: Lang[] }
+const { lang, path, translated } = Astro.props;
 const t = ui(lang);
 const items = [
   { key: 'home', href: withBase(`/${lang}/`), label: t.nav.home, current: path === '/' },
   { key: 'experience', href: withBase(`/${lang}/experience/`), label: t.nav.experience, current: path === '/experience/' },
+  ...(projectsLangs.includes(lang) ? [{ key: 'projects', href: withBase(`/${lang}/projects/`), label: t.nav.projects, current: path === '/projects/' }] : []),
   { key: 'about', href: withBase(`/${lang}/about/`), label: t.nav.about, current: path === '/about/' },
   { key: 'contact', href: '#contact', label: t.nav.contact, current: false },
 ];
@@ -21,7 +22,7 @@ const items = [
         <a href={i.href} aria-current={i.current ? 'page' : undefined} class:list={{ current: i.current }}>{i.label}</a>
       ))}
     </nav>
-    <LangSwitcher lang={lang} path={path} />
+    <LangSwitcher lang={lang} path={path} translated={translated} />
   </div>
 </header>
 <style>

@@ -96,4 +96,34 @@ const about = defineCollection({
   }),
 });
 
-export const collections = { home, experience, caseStudy, about };
+const projects = defineCollection({
+  loader: pages('projects'),
+  schema: z.object({
+    title: z.string(),
+    /** Meta description only; not shown on the page. */
+    description: z.string(),
+    intro: z.string(),
+    project: z.object({
+      year: z.string(),
+      platform: z.string(),
+      name: z.string(),
+      text: z.string(),
+      stack: z.array(z.string()).min(1),
+      caption: z.string(),
+      screens: z
+        .array(
+          z.object({
+            id: z.string().regex(/^[a-z-]+$/),
+            title: z.string(),
+            text: z.string(),
+            color: z.string().regex(/^#[0-9A-F]{6}$/),
+            image: z.string().regex(/^\/images\/projects\/.+\.webp$/),
+            alt: z.string().min(1),
+          }),
+        )
+        .length(5),
+    }),
+  }),
+});
+
+export const collections = { home, experience, caseStudy, about, projects };

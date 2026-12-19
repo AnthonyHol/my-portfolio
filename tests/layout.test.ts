@@ -4,10 +4,11 @@ import { htmlFiles, read } from './helpers';
 const pageFiles = () => htmlFiles().filter((f) => /dist\/(en|sr)\//.test(f));
 
 describe('header', () => {
-  it('has four nav links on the English home page', () => {
+  // Five since the Projects page (docs/superpowers/specs/2026-12-19-projects-page-design.md).
+  it('has five nav links on the English home page', () => {
     const html = read('dist/en/index.html');
     const nav = html.match(/<nav[\s\S]*?<\/nav>/)?.[0] ?? '';
-    expect(nav.match(/<a /g)).toHaveLength(4);
+    expect(nav.match(/<a /g)).toHaveLength(5);
   });
 
   it('links the language switcher to the Serbian home page', () => {
